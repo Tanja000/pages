@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReleasePilot – Datenschutzerklärung / Privacy Policy</title>
+  <meta name="description" content="Datenschutzerklärung und Privacy Policy für die Android-App ReleasePilot (de.lilapause.releasepilot)." />
+  <style>
+    :root {
+      --bg: #0c0618;
+      --bg-glow-1: rgba(126, 34, 206, 0.28);
+      --bg-glow-2: rgba(217, 70, 239, 0.18);
+      --surface: #1a1030;
+      --surface-soft: #231540;
+      --border: #3d2469;
+      --text: #f7f3ff;
+      --muted: #c6b7e6;
+      --accent: #c084fc;
+      --accent-strong: #7c3aed;
+      --accent-ink: #230847;
+      --badge-bg: #3b1469;
+      --badge-text: #f3e8ff;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f7f2ff;
+        --bg-glow-1: rgba(168, 85, 247, 0.16);
+        --bg-glow-2: rgba(236, 72, 153, 0.10);
+        --surface: #ffffff;
+        --surface-soft: #f2eaff;
+        --border: #dfcefa;
+        --text: #1e0b38;
+        --muted: #563b7e;
+        --accent: #7c3aed;
+        --accent-strong: #6d28d9;
+        --accent-ink: #ffffff;
+        --badge-bg: #e9d5ff;
+        --badge-text: #3b0764;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.65;
+      color: var(--text);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 12% 8%, var(--bg-glow-1), transparent 45%),
+        radial-gradient(circle at 88% 30%, var(--bg-glow-2), transparent 45%);
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, #2e1065, #5b21b6 55%, #7e22ce);
+      color: #faf5ff;
+      border: 1px solid rgba(192, 132, 252, 0.45);
+      border-radius: 24px;
+      padding: 26px 24px;
+      margin-bottom: 22px;
+      box-shadow: 0 18px 40px rgba(12, 6, 24, 0.35);
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.35rem, 2.8vw, 1.85rem);
+      line-height: 1.25;
+      color: #faf5ff;
+    }
+
+    .hero-sub {
+      margin: 6px 0 0;
+      font-size: 0.94rem;
+      color: #e9d5ff;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      background: rgba(12, 6, 24, 0.35);
+      padding: 5px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: #f3e8ff;
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.18s ease, color 0.18s ease;
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: #c084fc;
+      color: #230847;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.14);
+      color: #f5d0fe;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    section.policy-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px 24px;
+      margin-bottom: 22px;
+      box-shadow: 0 10px 28px rgba(12, 6, 24, 0.14);
+    }
+
+    section.policy-section.is-hidden {
+      display: none;
+    }
+
+    .section-badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      margin: 4px 0 12px;
+      font-size: 1.5rem;
+      line-height: 1.3;
+      color: var(--text);
+    }
+
+    h3 {
+      margin: 24px 0 8px;
+      font-size: 1.08rem;
+      color: var(--accent);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .callout {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin: 14px 0;
+    }
+
+    .callout strong {
+      color: var(--accent);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--surface-soft);
+      padding: 2px 6px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    footer {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 22px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    footer strong {
+      color: var(--text);
+    }
+
+    @media (max-width: 600px) {
+      header.hero,
+      section.policy-section {
+        padding: 20px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#faf5ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L4.5 14.5L9 19L12 16L15 19L19.5 14.5L12 2Z" />
+              <polyline points="9.5 12.5 11.5 14.5 15.5 10" />
+            </svg>
+          </div>
+          <div>
+            <h1>ReleasePilot</h1>
+            <p class="hero-sub">Datenschutzerklärung &amp; Privacy Policy</p>
+          </div>
+        </div>
+
+        <nav class="lang-switch" aria-label="Language switch">
+          <button type="button" class="lang-btn" id="btn-de" aria-pressed="false" onclick="setPolicyLang('de')">🇩🇪 Deutsch</button>
+          <button type="button" class="lang-btn" id="btn-en" aria-pressed="false" onclick="setPolicyLang('en')">🇬🇧 English</button>
+        </nav>
+      </div>
+
+      <div class="meta-pills">
+        <span class="pill">Lokale Projektspeicherung / Local Project Storage</span>
+        <span class="pill">Google AdMob &amp; UMP Consent</span>
+        <span class="pill">Stand / Updated: 28.11.2026</span>
+      </div>
+    </header>
+
+    <main>
+      <!-- DEUTSCHE VERSION -->
+      <section id="lang-de" class="policy-section" lang="de">
+        <span class="section-badge">🇩🇪 Deutsch · DSGVO &amp; Google Play</span>
+        <h2>Datenschutzerklärung für „ReleasePilot“</h2>
+
+        <div class="callout">
+          <strong>Kurzfassung:</strong> ReleasePilot benötigt kein Benutzerkonto. Alle App-Projekte, Checklisten, eigenen Schritte, Notizen und Zeitpläne werden ausschließlich lokal auf deinem Android-Gerät gespeichert. Zur Finanzierung zeigt die App Werbung über Google AdMob an (im EWR, im Vereinigten Königreich und in der Schweiz mit vorheriger Einwilligungsabfrage über Google UMP).
+        </div>
+
+        <h3>1. Verantwortliche Stelle</h3>
+        <p>
+          Verantwortlich für die Datenverarbeitung im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:<br />
+          <strong>Tanja Reize</strong><br />
+          Wilhelm-Busch-Str. 14<br />
+          81477 München<br />
+          Deutschland<br />
+          E-Mail: <a href="mailto:tanjareize@web.de">tanjareize@web.de</a>
+        </p>
+
+        <h3>2. Geltungsbereich</h3>
+        <p>
+          Diese Datenschutzerklärung gilt für die Android-App <strong>ReleasePilot</strong> (Paket-ID: <code>de.lilapause.releasepilot</code>) sowie für diese zugehörige Informations- und Datenschutzseite.
+        </p>
+
+        <h3>3. Datenspeicherung in der App (Lokal auf dem Gerät)</h3>
+        <p>
+          ReleasePilot erfordert keine Registrierung und übermittelt keine Checklisten-, Projekt- oder Notizdaten an eigene Server der Entwicklerin. Folgende von dir eingegebenen Daten werden ausschließlich lokal im geschützten App-Speicher (<em>Android Jetpack DataStore</em>) auf deinem Gerät gesichert:
+        </p>
+        <ul>
+          <li>Angelegte App-Projekte (App-Name, optionale Paket-ID, Versionsnummer, Kontotyp, AdMob-Option)</li>
+          <li>Fortschritt der Workflow-Schritte (erledigt, wartend, übersprungen, Teilaufgaben, eigene Schritte, Reihenfolge)</li>
+          <li>Zeitplan-Daten (Startdatum, geplanter Launch-Termin, individuelle Fälligkeitsdaten)</li>
+          <li>Persönliche Notizen zu einzelnen Schritten sowie App-Einstellungen (Sprache Deutsch/Englisch, heller/dunkler Modus, Hinweisstatus zur Bewertung)</li>
+        </ul>
+        <p>
+          <strong>Rechtsgrundlage:</strong> Bereitstellung der vom Nutzer gewünschten App-Funktionen auf dem Endgerät (Art. 6 Abs. 1 lit. b DSGVO).
+        </p>
+
+        <h3>4. Werbung über Google AdMob &amp; Einwilligung (UMP)</h3>
+        <p>
+          <strong>ReleasePilot</strong> bindet zur Einblendung von Anzeigen den Werbedienst <strong>Google AdMob</strong> ein. Anbieter im Europäischen Wirtschaftsraum (EWR), im Vereinigten Königreich und in der Schweiz ist Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Irland), weltweit zudem Google LLC (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA; EU-US Data Privacy Framework / Standardvertragsklauseln).
+        </p>
+        <ul>
+          <li><strong>Verarbeitete Datenkategorien:</strong> Beim Laden und Anzeigen von Werbung kann das Google Mobile Ads SDK insbesondere <em>Geräte- oder andere IDs</em> (Android-Werbe-ID / Advertising ID), die IP-Adresse (zur ungefähren Standortbestimmung), Interaktionen mit der App bzw. Anzeige (Impressionen, Klicks) sowie technische Diagnose- und Leistungsdaten zur Auslieferung und Betrugsprävention erfassen und teilen.</li>
+          <li><strong>Einwilligung via Google UMP:</strong> Im EWR, im Vereinigten Königreich und in der Schweiz fragt die App vor der Verarbeitung zu personalisierten Werbezwecken über die <strong>Google User Messaging Platform (UMP)</strong> deine ausdrückliche Einwilligung ab (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Ohne Einwilligung bzw. bei Ablehnung werden Anzeigen – soweit möglich – ausschließlich nicht-personalisiert bzw. kontextbezogen ausgeliefert.</li>
+          <li><strong>Widerruf &amp; Werbe-ID zurücksetzen:</strong> Du kannst deine Einwilligung jederzeit über die Einwilligungs-/Datenschutzeinstellungen anpassen oder die Android-Werbe-ID direkt in deinen Geräteeinstellungen unter <em>Einstellungen → Google → Werbung</em> zurücksetzen oder vollständig löschen.</li>
+          <li><strong>Systemberechtigungen:</strong> Hierfür können <code>com.google.android.gms.permission.AD_ID</code> sowie <code>INTERNET</code> und <code>ACCESS_NETWORK_STATE</code> verwendet werden.</li>
+          <li><strong>Datenschutz von Google:</strong> Weitere Informationen zur Datenverarbeitung durch Google findest du unter <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a> sowie <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>.</li>
+        </ul>
+
+        <h3>5. Google Play Billing (Freiwillige Unterstützung &amp; optionales Pro-Abo)</h3>
+        <p>
+          In der App besteht die Möglichkeit, die Entwicklung freiwillig über feste Einmalkauf-Beträge (1 €, 2 €, 5 € oder 10 €) zu unterstützen oder – sobald aktiviert – ein optionales Jahresabonnement für erweiterte Zeitplan-/Kalenderfunktionen über <strong>Google Play Billing</strong> abzuschließen.
+        </p>
+        <ul>
+          <li><strong>Zahlungsabwicklung:</strong> Sämtliche Zahlungen werden ausschließlich über Google Play (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland) abgewickelt.</li>
+          <li><strong>Keine Zahlungsdaten bei uns:</strong> Die Entwicklerin erhält niemals Kreditkarten-, Konto- oder Rechnungsdaten, sondern über die Google-Play-Billing-Schnittstelle lediglich eine technische Kaufbestätigung bzw. einen Abo-Status (aktiv/nicht aktiv), um den jeweiligen Status in der App freizuschalten bzw. abzuschließen.</li>
+          <li><strong>Berechtigungen:</strong> Für die Verbindung zum Google Play Store nutzt die App die Systemberechtigungen <code>com.android.vending.BILLING</code>, <code>INTERNET</code> und <code>ACCESS_NETWORK_STATE</code>.</li>
+          <li><strong>Rechtsgrundlage:</strong> Vertragserfüllung bzw. Durchführung vorvertraglicher Maßnahmen beim freiwilligen Kauf (Art. 6 Abs. 1 lit. b DSGVO) sowie berechtigtes Interesse an einer sicheren Zahlungsabwicklung über den offiziellen Store (Art. 6 Abs. 1 lit. f DSGVO).</li>
+        </ul>
+
+        <h3>6. Freiwillige App-Bewertung im Google Play Store</h3>
+        <p>
+          Wenn du aktiv auf die Schaltfläche zur App-Bewertung tippst, wird der Google Play Store (bzw. die Play-Store-App-Seite von <code>de.lilapause.releasepilot</code>) über ein Android-Intent geöffnet. Erst ab diesem Moment gelten die Nutzungs- und Datenschutzbedingungen von Google Play. Es findet keine automatische Hintergrundverbindung statt.
+        </p>
+
+        <h3>7. Android-System-Backup &amp; Löschung deiner Daten</h3>
+        <p>
+          Sofern du in den Android-Systemeinstellungen deines Geräts die automatische Gerätesicherung („Google-Backup“) aktiviert hast, kann Android verschlüsselte lokale App-Einstellungen im Rahmen der System-Sicherung (<code>android:allowBackup</code>) mitsichern. Du hast jederzeit volle Kontrolle über deine Daten:
+        </p>
+        <ul>
+          <li>Einzelne Projekte oder Schritte lassen sich direkt in der App entfernen.</li>
+          <li>Über die Android-Einstellungen („App-Daten / Speicher löschen“) oder durch Deinstallation der App werden sämtliche lokalen App-Daten rückstandslos vom Gerät gelöscht.</li>
+        </ul>
+
+        <h3>8. Bereitstellung dieser Webseite (Server-Logfiles)</h3>
+        <p>
+          Diese statische Seite verwendet <strong>keine Cookies</strong>, keine Web-Analyse und lädt keine externen Schriften oder Skripte von Drittservern nach. Beim reinen Aufruf dieser Seite im Browser verarbeitet der technische Hosting-Anbieter (GitHub Pages / GitHub, Inc. bzw. GitHub B.V.) technisch erforderliche Verbindungsdaten (z. B. IP-Adresse, Zeitpunkt des Abrufs, Browser-Typ) in Server-Logfiles zur Auslieferung und Systemsicherheit (Art. 6 Abs. 1 lit. f DSGVO).
+        </p>
+
+        <h3>9. Minderjährige</h3>
+        <p>
+          ReleasePilot richtet sich an App-Entwicklerinnen und App-Entwickler und erhebt wissentlich keine personenbezogenen Daten von Kindern unter 16 Jahren.
+        </p>
+
+        <h3>10. Deine Rechte nach der DSGVO</h3>
+        <p>
+          Soweit im Einzelfall personenbezogene Daten verarbeitet werden, stehen dir nach der DSGVO insbesondere folgende Rechte zu: Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) sowie Widerspruch (Art. 21 DSGVO). Zudem hast du ein Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde (z. B. dem Bayerischen Landesamt für Datenschutzaufsicht – BayLDA, Promenade 18, 91522 Ansbach).
+        </p>
+      </section>
+
+      <!-- ENGLISH VERSION -->
+      <section id="lang-en" class="policy-section" lang="en">
+        <span class="section-badge">🇬🇧 English · GDPR &amp; Google Play</span>
+        <h2>Privacy Policy for “ReleasePilot”</h2>
+
+        <div class="callout">
+          <strong>Summary:</strong> ReleasePilot requires no user account. All your app projects, checklists, custom steps, notes, and schedules are stored strictly locally on your Android device. To support free use, the app displays ads via Google AdMob (with prior consent via Google UMP in the EEA, UK, and Switzerland).
+        </div>
+
+        <h3>1. Data Controller</h3>
+        <p>
+          The controller responsible for data processing under the General Data Protection Regulation (GDPR) is:<br />
+          <strong>Tanja Reize</strong><br />
+          Wilhelm-Busch-Str. 14<br />
+          81477 Munich (München)<br />
+          Germany<br />
+          Email: <a href="mailto:tanjareize@web.de">tanjareize@web.de</a>
+        </p>
+
+        <h3>2. Scope</h3>
+        <p>
+          This Privacy Policy applies to the Android application <strong>ReleasePilot</strong> (Package ID: <code>de.lilapause.releasepilot</code>) and this accompanying privacy information page.
+        </p>
+
+        <h3>3. Local App Data Storage (On-Device Only)</h3>
+        <p>
+          ReleasePilot does not require sign-up and never transmits your checklists, app metadata, or notes to developer-operated servers. All data you create is saved exclusively inside private on-device storage (<em>Android Jetpack DataStore</em>):
+        </p>
+        <ul>
+          <li>Planned app projects (app title, optional package ID, version string, account type, AdMob workflow flag)</li>
+          <li>Step status (completed, waiting, skipped, sub-tasks, custom steps, custom ordering)</li>
+          <li>Schedule planning dates (start date, target launch date, custom task due dates)</li>
+          <li>Personal step notes and local preferences (language DE/EN, light/dark mode, rating prompt dismissal)</li>
+        </ul>
+        <p>
+          <strong>Legal basis:</strong> Performing the local app functionality requested by you (Art. 6(1)(b) GDPR).
+        </p>
+
+        <h3>4. Advertising via Google AdMob &amp; Consent (UMP)</h3>
+        <p>
+          <strong>ReleasePilot</strong> integrates <strong>Google AdMob</strong> to display advertisements. The provider for users in the EEA, United Kingdom, and Switzerland is Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Ireland), together with Google LLC (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA; EU-US Data Privacy Framework / Standard Contractual Clauses).
+        </p>
+        <ul>
+          <li><strong>Data categories processed:</strong> When loading and serving ads, the Google Mobile Ads SDK may collect and share <em>Device or other IDs</em> (Android Advertising ID), IP address (for approximate location), app/ad interaction events (impressions, clicks), as well as technical diagnostic and performance metrics for ad delivery, analytics, and fraud prevention.</li>
+          <li><strong>GDPR Consent via Google UMP:</strong> In the EEA, UK, and Switzerland, the app requests your consent before serving personalized advertising using Google’s <strong>User Messaging Platform (UMP)</strong> (Art. 6(1)(a) GDPR). If you decline personalized ads, only non-personalized or limited contextual ads are shown where supported.</li>
+          <li><strong>Withdrawing consent &amp; resetting Advertising ID:</strong> You can update or withdraw your consent at any time via the consent dialog settings and reset or delete your Android Advertising ID in Android Settings under <em>Settings → Google → Ads</em>.</li>
+          <li><strong>Permissions used:</strong> Ad delivery may rely on <code>com.google.android.gms.permission.AD_ID</code> alongside <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>.</li>
+          <li><strong>Google Privacy Resources:</strong> Learn more about how Google processes data at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>.</li>
+        </ul>
+
+        <h3>5. Google Play Billing (Voluntary Support &amp; Optional Pro Subscription)</h3>
+        <p>
+          The app offers optional one-time developer support presets (€1, €2, €5, or €10) and, once enabled, an optional yearly subscription for advanced calendar schedule tracking via <strong>Google Play Billing</strong>.
+        </p>
+        <ul>
+          <li><strong>Payment processing:</strong> All transactions are handled strictly by Google Play (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland).</li>
+          <li><strong>No payment details shared with developer:</strong> The developer never sees bank card, billing address, or financial account details — only technical purchase status/acknowledgment tokens from Google Play Billing to validate purchases or subscription status inside the app.</li>
+          <li><strong>Permissions used:</strong> Communicating with Google Play Billing requires <code>com.android.vending.BILLING</code>, <code>INTERNET</code>, and <code>ACCESS_NETWORK_STATE</code>.</li>
+          <li><strong>Legal basis:</strong> Contract performance for optional in-app purchases/subscriptions (Art. 6(1)(b) GDPR) and legitimate interest in secure billing via Google Play (Art. 6(1)(f) GDPR).</li>
+        </ul>
+
+        <h3>6. Optional Google Play Store Rating Action</h3>
+        <p>
+          Only if you explicitly tap the button to rate the app will Android open the Google Play Store listing for <code>de.lilapause.releasepilot</code>. From that point onward, Google Play’s own terms and privacy notice apply. No background requests are made automatically.
+        </p>
+
+        <h3>7. Android System Backup &amp; Data Deletion</h3>
+        <p>
+          If you have enabled Android device backup in your phone’s system settings, Android may include encrypted local app preferences in your personal system backup (<code>android:allowBackup</code>). You stay in full control at all times:
+        </p>
+        <ul>
+          <li>You can edit or delete projects and custom steps directly inside ReleasePilot.</li>
+          <li>Clearing app storage in Android settings or uninstalling ReleasePilot permanently deletes all local app data from your device.</li>
+        </ul>
+
+        <h3>8. Static Website Hosting</h3>
+        <p>
+          This page sets <strong>zero cookies</strong>, loads zero external fonts or scripts, and runs no analytics. When accessing this static website, the hosting provider (GitHub Pages) processes standard technical connection data (such as IP address, timestamp, and user agent) in server logs solely to deliver the page securely (Art. 6(1)(f) GDPR).
+        </p>
+
+        <h3>9. Children’s Privacy</h3>
+        <p>
+          ReleasePilot is designed for app developers and does not knowingly collect personal data from children under the age of 16.
+        </p>
+
+        <h3>10. Your GDPR Rights</h3>
+        <p>
+          Where personal data is processed, you have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20), and objection (Art. 21), as well as the right to lodge a complaint with a supervisory authority (for Bavaria, Germany: BayLDA, Ansbach).
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <strong>Impressum / Legal Notice:</strong> Tanja Reize, Wilhelm-Busch-Str. 14, 81477 München, Deutschland ·
+      E-Mail: <a href="mailto:tanjareize@web.de">tanjareize@web.de</a> ·
+      App: <strong>ReleasePilot</strong> (<code>de.lilapause.releasepilot</code>)
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var sectionDe = document.getElementById("lang-de");
+      var sectionEn = document.getElementById("lang-en");
+      var btnDe = document.getElementById("btn-de");
+      var btnEn = document.getElementById("btn-en");
+
+      window.setPolicyLang = function (mode) {
+        if (mode === "de") {
+          sectionDe.classList.remove("is-hidden");
+          sectionEn.classList.add("is-hidden");
+          document.documentElement.lang = "de";
+        } else {
+          sectionDe.classList.add("is-hidden");
+          sectionEn.classList.remove("is-hidden");
+          document.documentElement.lang = "en";
+        }
+        btnDe.setAttribute("aria-pressed", String(mode === "de"));
+        btnEn.setAttribute("aria-pressed", String(mode === "en"));
+      };
+
+      var sysLang = (navigator.language || "en").toLowerCase();
+      window.setPolicyLang(sysLang.indexOf("de") === 0 ? "de" : "en");
+    })();
+  </script>
+</body>
+</html>
