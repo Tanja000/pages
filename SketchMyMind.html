@@ -3,474 +3,806 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SketchMyMind – Datenschutzerklärung / Privacy Policy</title>
+  <title>SketchMyMind – Datenschutzerklärung &amp; Rechtliche Hinweise</title>
   <style>
     :root {
-      --bg: #f7f4fb;
+      --bg: #f6f3fc;
+      --bg-accent: radial-gradient(circle at 12% 8%, rgba(124, 58, 237, 0.14), transparent 42%),
+                   radial-gradient(circle at 88% 12%, rgba(236, 72, 153, 0.12), transparent 38%);
       --surface: #ffffff;
-      --surface-soft: #f2ecf9;
-      --ink: #1e1829;
-      --muted: #5c536b;
-      --accent: #6b3fa0;
-      --accent-soft: #ebe0f7;
-      --border: #e3d9ef;
-      --radius: 16px;
-      --shadow: 0 10px 30px rgba(45, 25, 75, 0.06);
+      --surface-soft: #faf8ff;
+      --border: #e5dcfa;
+      --primary: #6d28d9;
+      --primary-strong: #4c1d95;
+      --secondary: #db2777;
+      --text: #1f1733;
+      --text-muted: #554a70;
+      --badge-bg: #ede9fe;
+      --badge-text: #4c1d95;
+      --shadow: 0 10px 30px rgba(76, 29, 149, 0.08);
+      --radius: 20px;
     }
 
     * {
       box-sizing: border-box;
-      margin: 0;
-      padding: 0;
     }
 
     body {
+      margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-      background: radial-gradient(circle at top right, #efe6fa 0%, var(--bg) 52%);
-      color: var(--ink);
-      line-height: 1.68;
+      background-color: var(--bg);
+      background-image: var(--bg-accent);
+      color: var(--text);
+      line-height: 1.66;
       -webkit-font-smoothing: antialiased;
-      padding: 32px 16px 64px;
+    }
+
+    body[data-active-lang="de"] [data-lang="en"],
+    body[data-active-lang="en"] [data-lang="de"] {
+      display: none !important;
     }
 
     .container {
-      max-width: 820px;
+      max-width: 920px;
       margin: 0 auto;
+      padding: 28px 18px 56px;
     }
 
-    header.hero {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      padding: 28px 32px;
+    .topbar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 24px;
+      gap: 14px;
+      margin-bottom: 22px;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
     }
 
-    .brand-badge {
-      width: 46px;
-      height: 46px;
-      border-radius: 13px;
-      background: linear-gradient(135deg, #7c4dff 0%, #5b2d90 100%);
-      color: #fff;
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #6d28d9 0%, #db2777 100%);
       display: grid;
       place-items: center;
+      color: #ffffff;
       font-weight: 800;
-      font-size: 20px;
-      letter-spacing: -0.5px;
-      box-shadow: 0 6px 14px rgba(107, 63, 160, 0.25);
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+      box-shadow: 0 8px 18px rgba(109, 40, 217, 0.25);
     }
 
-    .brand h1 {
-      font-size: 1.45rem;
+    .brand-name {
+      font-size: 1.25rem;
       font-weight: 800;
       letter-spacing: -0.02em;
-      color: var(--ink);
-    }
-
-    .brand p {
-      font-size: 0.92rem;
-      color: var(--muted);
+      color: var(--primary-strong);
     }
 
     .lang-switch {
       display: inline-flex;
-      background: var(--surface-soft);
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 999px;
       padding: 4px;
-      gap: 4px;
+      box-shadow: 0 4px 14px rgba(76, 29, 149, 0.06);
     }
 
     .lang-btn {
-      border: none;
+      border: 0;
       background: transparent;
-      color: var(--muted);
-      font-weight: 600;
-      font-size: 0.88rem;
-      padding: 7px 16px;
+      color: var(--text-muted);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 8px 16px;
       border-radius: 999px;
       cursor: pointer;
-      transition: all 0.18s ease;
+      transition: background-color 0.18s ease, color 0.18s ease;
     }
 
-    .lang-btn.active {
-      background: var(--accent);
-      color: #fff;
-      box-shadow: 0 2px 8px rgba(107, 63, 160, 0.28);
+    .lang-btn[aria-pressed="true"] {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+      color: #ffffff;
     }
 
-    main.card {
+    .hero {
+      background: linear-gradient(135deg, #4c1d95 0%, #6d28d9 52%, #be185d 100%);
+      color: #ffffff;
+      border-radius: 26px;
+      padding: 32px 28px;
+      box-shadow: 0 18px 36px rgba(76, 29, 149, 0.18);
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+    }
+
+    .hero p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 1.02rem;
+      max-width: 72ch;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
+      padding: 24px 24px;
       box-shadow: var(--shadow);
-      padding: 36px 34px;
     }
 
-    .lang-section {
-      display: none;
-    }
-
-    .lang-section.active {
-      display: block;
-    }
-
-    h2 {
-      font-size: 1.55rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      color: var(--ink);
-      margin-bottom: 10px;
-    }
-
-    .lead {
-      color: var(--muted);
-      font-size: 1rem;
-      margin-bottom: 28px;
-      padding-bottom: 20px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    section.block {
-      margin-bottom: 26px;
-    }
-
-    section.block h3 {
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: var(--accent);
-      margin-bottom: 8px;
+    .card-header {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
+      margin-bottom: 12px;
     }
 
-    section.block p {
-      color: var(--ink);
-      margin-bottom: 10px;
-      font-size: 0.97rem;
+    .section-num {
+      display: inline-grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-weight: 800;
+      font-size: 0.9rem;
+      flex-shrink: 0;
     }
 
-    ul {
+    .card h2 {
+      margin: 0;
+      font-size: 1.18rem;
+      color: var(--primary-strong);
+      letter-spacing: -0.015em;
+    }
+
+    .card p {
+      margin: 0 0 10px;
+      color: var(--text);
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .card ul {
+      margin: 8px 0 0;
       padding-left: 20px;
-      margin: 8px 0 12px;
     }
 
-    li {
+    .card li {
       margin-bottom: 8px;
-      font-size: 0.96rem;
-      color: var(--ink);
+    }
+
+    .card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .callout {
+      margin-top: 12px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--surface-soft);
+      border-left: 4px solid var(--primary);
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .perm-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 0.94rem;
+    }
+
+    .perm-table th,
+    .perm-table td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .perm-table th {
+      color: var(--primary-strong);
+      font-weight: 700;
+      background: var(--surface-soft);
+    }
+
+    .perm-table tr:last-child td {
+      border-bottom: 0;
     }
 
     code {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.86em;
-      background: var(--surface-soft);
-      color: var(--accent);
+      font-size: 0.88em;
+      background: var(--badge-bg);
+      color: var(--badge-text);
       padding: 2px 6px;
       border-radius: 6px;
     }
 
-    .highlight-box {
-      background: var(--surface-soft);
-      border-left: 4px solid var(--accent);
-      border-radius: 0 12px 12px 0;
-      padding: 14px 18px;
-      margin: 14px 0;
-      font-size: 0.94rem;
-    }
-
-    .controller-card {
-      margin-top: 32px;
-      padding: 22px 24px;
-      border-radius: 14px;
-      background: linear-gradient(180deg, #faf7fe 0%, #f3ecfb 100%);
-      border: 1px solid var(--border);
-    }
-
-    .controller-card h3 {
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: var(--ink);
-      margin-bottom: 8px;
-    }
-
-    .controller-card p {
-      font-size: 0.95rem;
-      color: var(--muted);
-      line-height: 1.7;
-    }
-
-    .controller-card a {
-      color: var(--accent);
+    a {
+      color: var(--primary);
       font-weight: 600;
-      text-decoration: none;
-    }
-
-    .controller-card a:hover {
       text-decoration: underline;
+      text-underline-offset: 3px;
     }
 
-    @media (max-width: 600px) {
-      header.hero, main.card {
-        padding: 22px 20px;
+    .contact-card {
+      margin-top: 22px;
+      background: linear-gradient(180deg, #ffffff 0%, #f8f4ff 100%);
+      border: 1.5px solid #d8cbf8;
+    }
+
+    .contact-details {
+      margin-top: 8px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      font-style: normal;
+      line-height: 1.75;
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 24px 20px;
+      }
+
+      .card {
+        padding: 18px 16px;
+      }
+
+      .perm-table th,
+      .perm-table td {
+        display: block;
+        padding: 6px 10px;
+      }
+
+      .perm-table tr {
+        display: block;
+        padding: 8px 0;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .perm-table td {
+        border-bottom: 0;
       }
     }
   </style>
 </head>
-<body>
+<body data-active-lang="de">
   <div class="container">
-    <header class="hero">
+    <header class="topbar">
       <div class="brand">
-        <div class="brand-badge">S</div>
-        <div>
-          <h1>SketchMyMind</h1>
-          <p id="subtitle-text">Datenschutzerklärung</p>
-        </div>
+        <div class="brand-mark" aria-hidden="true">S</div>
+        <div class="brand-name">SketchMyMind</div>
       </div>
-
-      <div class="lang-switch" role="group" aria-label="Language switch">
-        <button type="button" class="lang-btn active" data-lang="de">Deutsch</button>
-        <button type="button" class="lang-btn" data-lang="en">English</button>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" id="btn-de" class="lang-btn" aria-pressed="true" onclick="setLanguage('de')">Deutsch</button>
+        <button type="button" id="btn-en" class="lang-btn" aria-pressed="false" onclick="setLanguage('en')">English</button>
       </div>
     </header>
 
-    <main class="card">
-      <!-- DEUTSCH -->
-      <article id="lang-de" class="lang-section active">
-        <h2>Datenschutzerklärung</h2>
-        <p class="lead">
-          Der Schutz deiner persönlichen Daten ist uns wichtig. Nachfolgend informieren wir dich transparent darüber,
-          welche Daten in SketchMyMind ausschließlich lokal auf deinem Gerät verarbeitet werden und in welchen Fällen
-          eine Übertragung an Drittanbieter (z. B. Google AdMob oder optionale KI-Funktionen) stattfindet.
+    <!-- DEUTSCH -->
+    <main data-lang="de">
+      <section class="hero">
+        <h1>Datenschutzerklärung &amp; Rechtliche Hinweise</h1>
+        <p>
+          SketchMyMind ist als datensparsame Offline-First-App konzipiert. Alle Notizen, Projekte,
+          Checklisten, Sketchnotes, Stimmungs-Einträge und Erinnerungen bleiben grundsätzlich lokal
+          auf dem jeweiligen Endgerät. Diese Hinweise erläutern transparent nach DSGVO und den
+          Google-Play-Vorgaben, welche Verarbeitungen innerhalb der App stattfinden und wann Daten
+          ausschließlich auf ausdrücklichen Nutzerwunsch oder nach Einwilligung übermittelt werden.
         </p>
+        <div class="pill-row">
+          <span class="pill">Offline-First (SQLite)</span>
+          <span class="pill">DSGVO Consent (Google UMP)</span>
+          <span class="pill">Keine Standortberechtigungen</span>
+          <span class="pill">Optionale KI nur auf Klick / Opt-in</span>
+        </div>
+      </section>
 
-        <section class="block">
-          <h3>1. Grundsatz: Offline-First für deine Inhalte</h3>
+      <div class="grid">
+        <article class="card">
+          <div class="card-header">
+            <span class="section-num">1</span>
+            <h2>Grundprinzip: Lokale Speicherung &amp; Datensparsamkeit</h2>
+          </div>
           <p>
-            <strong>SketchMyMind</strong> speichert alle von dir erstellten Notizen, Projekte, Checklisten,
-            Freihand-Skizzen, Stimmungs-Einträge und Erinnerungen <strong>ausschließlich lokal auf deinem Gerät</strong>
-            (lokale SQLite-Datenbank und Android SharedPreferences).
+            Sämtliche Notizen, Projekte, Kategorien, Checklisten, Freihand-Skizzen, Mindmaps,
+            Timelines, Stimmungs-Logs und Erinnerungen werden lokal auf dem Gerät in einer
+            SQLite-Datenbank sowie in Android-App-Einstellungen (<code>SharedPreferences</code>)
+            gespeichert.
           </p>
-          <p>
-            Wir betreiben keine eigenen Server zur Speicherung deiner Notizen oder persönlichen Inhalte.
-          </p>
-        </section>
+          <ul>
+            <li>Es ist kein Benutzerkonto und keine Registrierung erforderlich.</li>
+            <li>Die verantwortliche Stelle betreibt keine eigenen Cloud-Server zur Speicherung von Nutzerinhalten.</li>
+            <li>Rechtsgrundlage der lokalen Verarbeitung zur App-Bereitstellung ist Art. 6 Abs. 1 lit. b DSGVO.</li>
+          </ul>
+        </article>
 
-        <section class="block">
-          <h3>2. Werbung &amp; Einwilligungsverwaltung (Google AdMob &amp; Google UMP)</h3>
+        <article class="card">
+          <div class="card-header">
+            <span class="section-num">2</span>
+            <h2>Werbung &amp; DSGVO-Einwilligung (Google AdMob &amp; Google UMP)</h2>
+          </div>
           <p>
-            Zur Finanzierung der kostenlosen Nutzung bindet SketchMyMind Werbebanner über
-            <strong>Google AdMob</strong> (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland) ein.
+            Zur kostenfreien Finanzierung der App bindet SketchMyMind den Werbedienst
+            <strong>Google AdMob</strong> (Google Ireland Limited, Gordon House, Barrow Street,
+            Dublin 4, Irland) für Banner-Anzeigen ein.
           </p>
-          <div class="highlight-box">
-            <strong>DSGVO-Einwilligung (Google User Messaging Platform):</strong> Im Europäischen Wirtschaftsraum (EWR),
-            Großbritannien und der Schweiz wird vor dem Laden von Werbeanzeigen ein Einwilligungsdialog angezeigt.
-            Erst nach deiner Entscheidung werden Anzeigen entsprechend deiner Auswahl (personalisiert oder nicht
-            personalisiert) geladen.
+          <ul>
+            <li>
+              <strong>Consent-Abfrage vor Anzeigenladung:</strong> Im Europäischen Wirtschaftsraum (EWR),
+              im Vereinigten Königreich und in der Schweiz wird vor dem Laden von Werbeanzeigen über
+              die <strong>Google User Messaging Platform (UMP)</strong> eine transparente Einwilligungsabfrage
+              gemäß Art. 6 Abs. 1 lit. a DSGVO angezeigt.
+            </li>
+            <li>
+              <strong>Verarbeitete Daten durch Google:</strong> Je nach gewählter Einwilligung können
+              insbesondere die Geräte-/Werbe-ID (<code>AD_ID</code>), IP-Adresse, ein daraus
+              abgeleiteter ungefährer Standort auf Netzwerkebene, Geräteinformationen, App-Interaktionen
+              sowie Diagnose- und Betrugspräventionsdaten durch Google verarbeitet werden.
+            </li>
+            <li>
+              <strong>Widerruf jederzeit in der App:</strong> Eine erteilte Einwilligung oder Ablehnung
+              lässt sich jederzeit innerhalb von SketchMyMind unter
+              <em>Einstellungen &rarr; „Werbe-Datenschutzeinstellungen“</em> anpassen oder widerrufen.
+            </li>
+          </ul>
+          <p style="margin-top: 10px;">
+            Weitere Informationen zur Datenverarbeitung durch Google finden sich in der
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Google</a>
+            sowie in den
+            <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Hinweisen zu Google-Partnerdiensten</a>.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <span class="section-num">3</span>
+            <h2>Optionale KI-Funktionen (On-Click &amp; Opt-in)</h2>
+          </div>
+          <p>
+            Ohne aktive Auslösung durch die Nutzerin oder den Nutzer verlassen keine Notiztexte das Gerät.
+            Für KI-Funktionen bestehen drei klar getrennte Wege:
+          </p>
+          <ul>
+            <li>
+              <strong>100 % lokale On-Device-Analyse:</strong> Ist keine Online-KI aktiviert und keine
+              Internetverbindung vorhanden, erfolgen Titel-Vorschläge, Prioritäten, Kategorien,
+              Stichpunkte und Ideen vollständig offline durch lokale Heuristiken auf dem Gerät.
+            </li>
+            <li>
+              <strong>Kostenlose Online-KI auf Klick oder Opt-in (<code>text.pollinations.ai</code>):</strong>
+              Nur wenn aktiv auf die Schaltfläche <em>„Stichpunkte &amp; KI-Ideen erstellen“</em> getippt
+              oder in den Einstellungen <em>„Online-KI“</em> aktiviert wird, wird der aktuelle Notiztext
+              (begrenzt auf maximal 1.800 Zeichen, ohne Kontodaten oder Nutzerprofile) verschlüsselt per
+              HTTPS an den externen Dienst <code>text.pollinations.ai</code> übertragen, um einen Titel,
+              gefilterte Stichpunkte sowie thematisch passende Zusatzideen zu generieren
+              (Rechtsgrundlage: Art. 6 Abs. 1 lit. a bzw. lit. b DSGVO auf aktive Nutzeranforderung).
+            </li>
+            <li>
+              <strong>Eigener API-Schlüssel (Bring Your Own Key – Gemini, Groq, OpenAI):</strong>
+              Nur wenn aktiv ein externer Anbieter ausgewählt und ein eigener API-Key eingetragen wird,
+              werden Sprache oder Text direkt an den gewählten Anbieter (Google Gemini, Groq oder OpenAI)
+              gesendet. Der eingetragene API-Schlüssel wird lokal in einer separaten Einstellungsdatei
+              abgelegt und vom Android-Cloud-Backup ausgeschlossen.
+            </li>
+          </ul>
+          <div class="callout">
+            Hinweis: In freiwilligen KI-Anfragen sollten keine hochsensiblen Geheimnisse, Passwörter
+            oder fremden personenbezogenen Daten ohne entsprechende Berechtigung eingegeben werden.
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <span class="section-num">4</span>
+            <h2>Spracherkennung, Teilen (PNG/PDF), Play Billing &amp; Bewertungen</h2>
           </div>
           <ul>
-            <li><strong>Verarbeitete Daten durch Google AdMob:</strong> Je nach deiner Einwilligung können die Android-Werbe-ID (<code>AD_ID</code>), IP-Adresse, technische Geräteinformationen (Gerätemodell, Betriebssystem, Bildschirmgröße) sowie Interaktionen mit Anzeigen verarbeitet werden.</li>
-            <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO (Einwilligung über das UMP-Consent-Formular).</li>
-            <li><strong>Widerruf &amp; Änderung:</strong> Du kannst deine Einwilligung jederzeit direkt in der App unter <em>Einstellungen → Werbe-Datenschutzeinstellungen</em> ändern oder widerrufen.</li>
+            <li>
+              <strong>Spracheingabe &amp; Vorlesen (TTS):</strong> Sprachdiktate und Vorlesefunktionen
+              nutzen den auf dem jeweiligen Android-Gerät systemseitig konfigurierten Sprach- bzw.
+              Text-to-Speech-Dienst.
+            </li>
+            <li>
+              <strong>Teilen &amp; Export (PNG / PDF):</strong> Projekt-Skizzen, Mindmaps, Timelines,
+              Eisenhower-Matrizen und Sketchnotes werden lokal im internen App-Cache als PNG-Bild oder
+              PDF-Dokument gerendert und erst nach aktivem Antippen über das Android-Teilen-Menü
+              (<code>FileProvider</code>) ausschließlich an die von der Nutzerin bzw. dem Nutzer gewählte
+              Ziel-App übergeben.
+            </li>
+            <li>
+              <strong>Freiwillige Unterstützung (Google Play Billing):</strong> Optionale
+              Entwickler-Unterstützungsbeträge (2 €, 5 €, 10 €) werden ausschließlich über Google Play
+              Billing abgewickelt. Alle App-Funktionen sind ohne Zahlung vollständig nutzbar. Es gelten
+              die Zahlungs- und Datenschutzbestimmungen von Google Play.
+            </li>
+            <li>
+              <strong>Play-Store-Bewertungen:</strong> Die optionale Bewertungsfunktion verlinkt auf
+              Anfrage direkt zum Eintrag im Google Play Store (ohne Verpflichtung und ohne Gegenleistung).
+            </li>
           </ul>
-          <p>
-            Weitere Informationen zur Datenverarbeitung durch Google findest du in der
-            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google-Datenschutzerklärung</a>.
-          </p>
-        </section>
+        </article>
 
-        <section class="block">
-          <h3>3. Optionale Online-Funktionen (nur auf deinen Wunsch)</h3>
+        <article class="card">
+          <div class="card-header">
+            <span class="section-num">5</span>
+            <h2>App-Berechtigungen (Minimalprinzip)</h2>
+          </div>
+          <p>
+            SketchMyMind fordert nur Berechtigungen an, die für den gewählten Funktionsumfang technisch
+            erforderlich sind. <strong>Es werden ausdrücklich keine Standortberechtigungen
+            (<code>ACCESS_FINE_LOCATION</code> oder <code>ACCESS_COARSE_LOCATION</code>) angefordert.</strong>
+          </p>
+          <table class="perm-table">
+            <thead>
+              <tr>
+                <th>Berechtigung</th>
+                <th>Zweck &amp; Einsatzzeitpunkt</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>RECORD_AUDIO</code></td>
+                <td>Optional, erst nach Freigabe beim Start von Sprachnotizen.</td>
+              </tr>
+              <tr>
+                <td><code>READ_CALENDAR</code> / <code>WRITE_CALENDAR</code></td>
+                <td>Optional, nur bei aktivierter Kalendersynchronisation für Erinnerungen.</td>
+              </tr>
+              <tr>
+                <td><code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>VIBRATE</code>, <code>RECEIVE_BOOT_COMPLETED</code></td>
+                <td>Auslösung geplanter Erinnerungen, Abend-Check-ins und Funky-Alarme auch nach einem Geräteneustart.</td>
+              </tr>
+              <tr>
+                <td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>AD_ID</code></td>
+                <td>Google AdMob / UMP Consent-Verwaltung, Google Play Billing sowie aktiv ausgelöste Online-KI-Anfragen.</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <span class="section-num">6</span>
+            <h2>Backup, Löschung &amp; Betroffenenrechte (DSGVO)</h2>
+          </div>
           <ul>
             <li>
-              <strong>Kostenlose Online-KI für Kurztitel (Opt-in):</strong> Standardmäßig deaktiviert. Nur wenn du diese
-              Funktion in den Einstellungen aktivierst, wird zum Erstellen eines kurzen Titels der Notiztext (ohne
-              Konto- oder Profildaten) verschlüsselt per HTTPS an <code>text.pollinations.ai</code> übertragen.
+              <strong>Lokale Datensicherung &amp; Sofortlöschung:</strong> Innerhalb der Einstellungen
+              kann jederzeit ein vollständiges lokales JSON-Backup exportiert, wieder importiert oder über
+              <em>„Alle Daten löschen“</em> der gesamte lokale Datenbestand restlos entfernt werden.
             </li>
             <li>
-              <strong>Eigener KI-API-Schlüssel (Gemini / Groq / OpenAI):</strong> Nur wenn du in den Einstellungen aktiv
-              einen Anbieter auswählst und deinen eigenen API-Schlüssel hinterlegst, werden Spracheingaben bzw. Texte
-              direkt an diesen Anbieter gesendet. Dein Schlüssel bleibt lokal in einer vom Android-Cloud-Backup
-              ausgeschlossenen Datei gespeichert.
+              <strong>System-Backup:</strong> Die Standardkonfiguration von Android Backup kann je nach
+              Geräteeinstellung lokale App-Daten sichern (der optional hinterlegte KI-API-Schlüssel ist
+              explizit ausgeschlossen).
             </li>
             <li>
-              <strong>Spracherkennung &amp; Sprachausgabe (TTS):</strong> Nutzt die auf deinem Gerät konfigurierte
-              Android-Sprachverarbeitung.
-            </li>
-            <li>
-              <strong>Google Play Billing &amp; In-App Review:</strong> Freiwillige Unterstützungsbeiträge (2 € / 5 € / 10 €)
-              sowie optionale App-Bewertungen laufen ausschließlich über Google Play. Zahlungsdaten verarbeitet allein Google Play.
+              <strong>Rechte betroffener Personen:</strong> Nach der DSGVO bestehen Rechte auf Auskunft
+              (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung
+              (Art. 18), Datenübertragbarkeit (Art. 20), Widerspruch (Art. 21), jederzeitigen Widerruf
+              erteilter Einwilligungen (Art. 7 Abs. 3) sowie das Recht auf Beschwerde bei einer
+              Datenschutz-Aufsichtsbehörde (Art. 77 DSGVO, z.&nbsp;B. beim Bayerischen Landesamt für
+              Datenschutzaufsicht – BayLDA).
             </li>
           </ul>
-        </section>
+        </article>
 
-        <section class="block">
-          <h3>4. Berechtigungen nach dem Minimalprinzip</h3>
+        <article class="card">
+          <div class="card-header">
+            <span class="section-num">7</span>
+            <h2>Open-Source-Lizenzen &amp; Schriftarten</h2>
+          </div>
           <ul>
-            <li><code>RECORD_AUDIO</code> <em>(optional)</em>: Nur wenn du Sprachnotizen aufnimmst.</li>
-            <li><code>READ_CALENDAR</code> / <code>WRITE_CALENDAR</code> <em>(optional)</em>: Nur wenn du Erinnerungen mit deinem Gerätekalender synchronisierst.</li>
-            <li><code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>VIBRATE</code>, <code>RECEIVE_BOOT_COMPLETED</code>: Für zuverlässige Erinnerungen und Alarme, auch nach einem Neustart.</li>
-            <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>AD_ID</code>: Für Google AdMob &amp; UMP-Einwilligung, optionale KI-Funktionen sowie Google Play Billing/Review.</li>
+            <li><strong>Schriftart „Caveat“:</strong> Lizenziert unter der SIL Open Font License 1.1.</li>
+            <li><strong>Android Jetpack, Compose, Material Icons, WorkManager &amp; Kotlin-Bibliotheken:</strong> Lizenziert unter der Apache License 2.0.</li>
+            <li><strong>Google Play Billing, Play In-App Review, Google Mobile Ads &amp; UMP SDK:</strong> Nutzung gemäß den Google APIs / Google Play Nutzungsbedingungen.</li>
           </ul>
-        </section>
+        </article>
 
-        <section class="block">
-          <h3>5. Backups &amp; Löschung deiner Daten</h3>
+        <article class="card contact-card">
+          <div class="card-header">
+            <span class="section-num">8</span>
+            <h2>Verantwortliche Stelle &amp; Kontakt</h2>
+          </div>
           <p>
-            Du behältst jederzeit die volle Kontrolle über deine Daten: Du kannst in der App ein lokales JSON-Backup
-            exportieren, wiederherstellen oder über <em>Einstellungen → Alle Daten löschen</em> sämtliche lokal
-            gespeicherten Inhalte restlos entfernen.
+            Bei Fragen zum Datenschutz, zur Ausübung von Betroffenenrechten oder zu rechtlichen
+            Hinweisen rund um SketchMyMind steht folgende verantwortliche Stelle zur Verfügung:
           </p>
-        </section>
-
-        <section class="controller-card">
-          <h3>Verantwortliche</h3>
-          <p>
-            Tanja Reize<br />
+          <address class="contact-details">
+            <strong>Tanja Reize</strong><br />
             Wilhelm-Busch Str. 41<br />
             81477 München<br />
             E-Mail: <a href="mailto:tanjareize@web.de">tanjareize@web.de</a>
-          </p>
-        </section>
-      </article>
+          </address>
+        </article>
+      </div>
+    </main>
 
-      <!-- ENGLISH -->
-      <article id="lang-en" class="lang-section">
-        <h2>Privacy Policy</h2>
-        <p class="lead">
-          Protecting your privacy is important to us. Below we transparently explain which data SketchMyMind processes
-          locally on your device and when data is shared with third-party services (such as Google AdMob or optional AI tools).
+    <!-- ENGLISH -->
+    <main data-lang="en">
+      <section class="hero">
+        <h1>Privacy Policy &amp; Legal Notice</h1>
+        <p>
+          SketchMyMind is designed as a data-minimizing, offline-first application. All notes,
+          projects, checklists, sketchnotes, mood logs, and reminders remain stored locally on the
+          device by default. In accordance with the GDPR and Google Play policies, this notice explains
+          how data is handled inside the app and under which exact conditions data leaves the device
+          upon user request or consent.
         </p>
+        <div class="pill-row">
+          <span class="pill">Offline-First (SQLite)</span>
+          <span class="pill">GDPR Consent (Google UMP)</span>
+          <span class="pill">Zero Location Permissions</span>
+          <span class="pill">Optional AI on Tap / Opt-in</span>
+        </div>
+      </section>
 
-        <section class="block">
-          <h3>1. Core Principle: Offline-First for Your Content</h3>
+      <div class="grid">
+        <article class="card">
+          <div class="card-header">
+            <span class="section-num">1</span>
+            <h2>Core Principle: Local Storage &amp; Data Minimization</h2>
+          </div>
           <p>
-            <strong>SketchMyMind</strong> stores all notes, projects, checklists, hand-drawn sketches, mood entries, and
-            reminders you create <strong>exclusively on your device</strong> (local SQLite database and Android SharedPreferences).
+            All notes, projects, categories, checklists, freehand sketches, mindmaps, timelines, mood
+            entries, and reminders are stored locally on the device in a SQLite database and Android
+            app preferences (<code>SharedPreferences</code>).
           </p>
-          <p>
-            We do not operate any own backend servers to store your personal notes or content.
-          </p>
-        </section>
+          <ul>
+            <li>No user account or registration is required.</li>
+            <li>The controller does not operate own cloud servers to store user content.</li>
+            <li>Legal basis for local processing necessary to provide app functionality: Art. 6(1)(b) GDPR.</li>
+          </ul>
+        </article>
 
-        <section class="block">
-          <h3>2. Advertising &amp; Consent Management (Google AdMob &amp; Google UMP)</h3>
+        <article class="card">
+          <div class="card-header">
+            <span class="section-num">2</span>
+            <h2>Advertising &amp; GDPR Consent (Google AdMob &amp; Google UMP)</h2>
+          </div>
           <p>
-            To keep the app free to use, SketchMyMind displays banner ads via <strong>Google AdMob</strong>
-            (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland).
+            To keep the app free of charge, SketchMyMind uses <strong>Google AdMob</strong> (Google
+            Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland) to display banner ads.
           </p>
-          <div class="highlight-box">
-            <strong>GDPR Consent (Google User Messaging Platform):</strong> In the European Economic Area (EEA), the UK,
-            and Switzerland, a consent dialog is presented before any ads are loaded. Ads are only requested according
-            to your choice (personalized or non-personalized).
+          <ul>
+            <li>
+              <strong>Consent prompt before loading ads:</strong> In the European Economic Area (EEA),
+              the United Kingdom, and Switzerland, Google's <strong>User Messaging Platform (UMP)</strong>
+              presents a GDPR consent form (Art. 6(1)(a) GDPR) before ads are requested.
+            </li>
+            <li>
+              <strong>Data processed by Google:</strong> Depending on the user's consent selection,
+              Google may process the device/advertising ID (<code>AD_ID</code>), IP address (and coarse
+              network-derived location), device diagnostics, ad interactions, and fraud-prevention signals.
+            </li>
+            <li>
+              <strong>Revoke or update consent anytime:</strong> Consent choices can be reviewed,
+              changed, or withdrawn at any time inside SketchMyMind under
+              <em>Settings &rarr; "Ad Privacy Settings"</em>.
+            </li>
+          </ul>
+          <p style="margin-top: 10px;">
+            Further details are available in the
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+            and
+            <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from partner sites and apps</a>.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <span class="section-num">3</span>
+            <h2>Optional AI Features (On-Tap &amp; Opt-in)</h2>
+          </div>
+          <p>
+            Without explicit user action, note content never leaves the device. AI functionality
+            follows three clearly separated paths:
+          </p>
+          <ul>
+            <li>
+              <strong>100% On-Device Analysis:</strong> When online AI is disabled or no internet
+              connection is present, title generation, prioritization, categorization, bullet extraction,
+              and idea suggestions run entirely locally on the device.
+            </li>
+            <li>
+              <strong>Free Online AI on Tap or Opt-in (<code>text.pollinations.ai</code>):</strong>
+              Only when the user actively taps <em>"Extract Key Points &amp; AI Ideas"</em> or enables
+              <em>"Online AI"</em> in Settings is the note text (capped at 1,800 characters, without
+              any account or profile identifiers) sent over encrypted HTTPS to
+              <code>text.pollinations.ai</code> to synthesize a title, filter key bullet points, and
+              propose tailored ideas (legal basis: Art. 6(1)(a) / Art. 6(1)(b) GDPR upon direct user trigger).
+            </li>
+            <li>
+              <strong>Bring Your Own API Key (Gemini, Groq, OpenAI):</strong>
+              Only when a user deliberately selects an external provider and supplies their own API key
+              is audio or text transmitted directly to that chosen provider (Google Gemini, Groq, or
+              OpenAI). The API key is stored locally in a dedicated preference file excluded from Android
+              Cloud Backup.
+            </li>
+          </ul>
+          <div class="callout">
+            Notice: Sensitive secrets, passwords, or third-party personal data should not be submitted
+            to optional external AI endpoints without proper authorization.
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <span class="section-num">4</span>
+            <h2>Speech Recognition, Sharing (PNG/PDF), Play Billing &amp; Ratings</h2>
           </div>
           <ul>
-            <li><strong>Data Processed by Google AdMob:</strong> Depending on your consent choice, Google may process your Android Advertising ID (<code>AD_ID</code>), IP address, technical device information (device model, OS version, screen size), and ad interactions.</li>
-            <li><strong>Legal Basis:</strong> Art. 6(1)(a) GDPR (consent via the UMP consent form).</li>
-            <li><strong>Change or Withdraw Consent:</strong> You can update or withdraw your consent at any time inside the app under <em>Settings → Ad Privacy Settings</em>.</li>
+            <li>
+              <strong>Voice Dictation &amp; Read-Aloud (TTS):</strong> Voice input and text-to-speech
+              features use the Android speech recognition and TTS services configured on the device.
+            </li>
+            <li>
+              <strong>Sharing &amp; Export (PNG / PDF):</strong> Project sketches, mindmaps, timelines,
+              Eisenhower matrices, and sketchnotes are rendered locally into the internal app cache as
+              PNG images or PDF documents and shared only via the Android Share Sheet
+              (<code>FileProvider</code>) with the specific target app chosen by the user.
+            </li>
+            <li>
+              <strong>Voluntary Support (Google Play Billing):</strong> Optional developer tips (€2, €5,
+              €10) are processed exclusively via Google Play Billing. All app features remain free of
+              charge without payment. Google Play's privacy policy applies.
+            </li>
+            <li>
+              <strong>Play Store Ratings:</strong> The optional rating button links directly to the
+              Google Play Store listing upon request, without obligation or incentives.
+            </li>
           </ul>
-          <p>
-            More details on how Google processes data are available in the
-            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
-          </p>
-        </section>
+        </article>
 
-        <section class="block">
-          <h3>3. Optional Online Features (User Opt-In Only)</h3>
+        <article class="card">
+          <div class="card-header">
+            <span class="section-num">5</span>
+            <h2>App Permissions (Least-Privilege Principle)</h2>
+          </div>
+          <p>
+            SketchMyMind requests only the permissions strictly necessary for its features.
+            <strong>No location permissions (<code>ACCESS_FINE_LOCATION</code> or
+            <code>ACCESS_COARSE_LOCATION</code>) are declared or used.</strong>
+          </p>
+          <table class="perm-table">
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>Purpose &amp; When Used</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>RECORD_AUDIO</code></td>
+                <td>Optional, requested only when initiating voice note capture.</td>
+              </tr>
+              <tr>
+                <td><code>READ_CALENDAR</code> / <code>WRITE_CALENDAR</code></td>
+                <td>Optional, used only when calendar sync is enabled for reminders.</td>
+              </tr>
+              <tr>
+                <td><code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>VIBRATE</code>, <code>RECEIVE_BOOT_COMPLETED</code></td>
+                <td>Triggers scheduled reminders, evening check-ins, and funky alarms reliably, including after device reboot.</td>
+              </tr>
+              <tr>
+                <td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>AD_ID</code></td>
+                <td>Google AdMob / UMP Consent handling, Google Play Billing, and user-triggered online AI requests.</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <span class="section-num">6</span>
+            <h2>Backup, Deletion &amp; GDPR Rights</h2>
+          </div>
           <ul>
             <li>
-              <strong>Free Online AI Title Helper (Opt-In):</strong> Disabled by default. Only when explicitly enabled in
-              Settings is note text (without personal account identifiers) sent over HTTPS to <code>text.pollinations.ai</code>
-              to suggest a concise title.
+              <strong>Local Backup &amp; One-Tap Erasure:</strong> Inside Settings, users can export or
+              import a complete local JSON backup anytime or erase all local app data permanently with
+              <em>"Clear All Data"</em>.
             </li>
             <li>
-              <strong>Bring-Your-Own AI Key (Gemini / Groq / OpenAI):</strong> Only when you actively select a provider
-              and enter your own API key is speech/text sent directly to that provider. Your key is stored locally in a
-              dedicated file excluded from Android Cloud Backup.
+              <strong>System Backup:</strong> Standard Android Backup may back up local app data depending
+              on device settings; optional user-entered AI API keys are explicitly excluded from cloud backup.
             </li>
             <li>
-              <strong>Speech Recognition &amp; Text-to-Speech:</strong> Uses the Android speech/TTS services configured on your device.
-            </li>
-            <li>
-              <strong>Google Play Billing &amp; In-App Review:</strong> Voluntary developer tips (€2 / €5 / €10) and optional
-              Play Store reviews are processed exclusively by Google Play under Google's Privacy Policy.
+              <strong>Data Subject Rights:</strong> Under the GDPR, users have the right to access
+              (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18),
+              data portability (Art. 20), objection (Art. 21), withdrawal of consent at any time
+              (Art. 7(3)), and the right to lodge a complaint with a supervisory authority (Art. 77 GDPR,
+              e.g., the Bavarian Data Protection Authority – BayLDA).
             </li>
           </ul>
-        </section>
+        </article>
 
-        <section class="block">
-          <h3>4. Least-Privilege Permissions</h3>
+        <article class="card">
+          <div class="card-header">
+            <span class="section-num">7</span>
+            <h2>Open-Source &amp; Font Licenses</h2>
+          </div>
           <ul>
-            <li><code>RECORD_AUDIO</code> <em>(optional)</em>: Only when recording voice notes.</li>
-            <li><code>READ_CALENDAR</code> / <code>WRITE_CALENDAR</code> <em>(optional)</em>: Only when syncing reminders with your device calendar.</li>
-            <li><code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>VIBRATE</code>, <code>RECEIVE_BOOT_COMPLETED</code>: For delivering scheduled reminders and alarms, including after device reboot.</li>
-            <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>AD_ID</code>: For Google AdMob &amp; UMP Consent, optional user-enabled AI requests, and Google Play Billing/Review.</li>
+            <li><strong>"Caveat" Font:</strong> Licensed under the SIL Open Font License 1.1.</li>
+            <li><strong>Android Jetpack, Compose, Material Icons, WorkManager &amp; Kotlin Libraries:</strong> Licensed under the Apache License 2.0.</li>
+            <li><strong>Google Play Billing, Play In-App Review, Google Mobile Ads &amp; UMP SDK:</strong> Governed by the Google APIs / Google Play Terms of Service.</li>
           </ul>
-        </section>
+        </article>
 
-        <section class="block">
-          <h3>5. Backups &amp; Data Deletion</h3>
+        <article class="card contact-card">
+          <div class="card-header">
+            <span class="section-num">8</span>
+            <h2>Controller &amp; Contact</h2>
+          </div>
           <p>
-            You stay in full control of your data at all times: you can export or restore a local JSON backup, or erase
-            all locally stored app data in one tap via <em>Settings → Clear All Data</em>.
+            For questions regarding privacy, exercising data subject rights, or legal notices
+            concerning SketchMyMind, please contact the controller:
           </p>
-        </section>
-
-        <section class="controller-card">
-          <h3>Controller</h3>
-          <p>
-            Tanja Reize<br />
+          <address class="contact-details">
+            <strong>Tanja Reize</strong><br />
             Wilhelm-Busch Str. 41<br />
             81477 München<br />
             Email: <a href="mailto:tanjareize@web.de">tanjareize@web.de</a>
-          </p>
-        </section>
-      </article>
+          </address>
+        </article>
+      </div>
     </main>
   </div>
 
   <script>
-    (function () {
-      const buttons = document.querySelectorAll('.lang-btn');
-      const sections = {
-        de: document.getElementById('lang-de'),
-        en: document.getElementById('lang-en')
-      };
-      const subtitle = document.getElementById('subtitle-text');
-      const subtitles = {
-        de: 'Datenschutzerklärung',
-        en: 'Privacy Policy'
-      };
-
-      function setLanguage(lang) {
-        if (!sections[lang]) return;
-        document.documentElement.lang = lang;
-        subtitle.textContent = subtitles[lang];
-        Object.keys(sections).forEach((key) => {
-          sections[key].classList.toggle('active', key === lang);
-        });
-        buttons.forEach((btn) => {
-          btn.classList.toggle('active', btn.dataset.lang === lang);
-        });
-      }
-
-      buttons.forEach((btn) => {
-        btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
-      });
-    })();
+    function setLanguage(lang) {
+      var normalized = lang === 'en' ? 'en' : 'de';
+      document.body.setAttribute('data-active-lang', normalized);
+      document.documentElement.setAttribute('lang', normalized);
+      document.getElementById('btn-de').setAttribute('aria-pressed', normalized === 'de' ? 'true' : 'false');
+      document.getElementById('btn-en').setAttribute('aria-pressed', normalized === 'en' ? 'true' : 'false');
+      document.title = normalized === 'en'
+        ? 'SketchMyMind – Privacy Policy & Legal Notice'
+        : 'SketchMyMind – Datenschutzerklärung & Rechtliche Hinweise';
+    }
   </script>
 </body>
 </html>
