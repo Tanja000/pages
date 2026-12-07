@@ -423,9 +423,11 @@
             <li>
               <strong>Eigener API-Schlüssel (Bring Your Own Key – Gemini, Groq, OpenAI):</strong>
               Nur wenn aktiv ein externer Anbieter ausgewählt und ein eigener API-Key eingetragen wird,
-              werden Sprache oder Text direkt an den gewählten Anbieter (Google Gemini, Groq oder OpenAI)
-              gesendet. Der eingetragene API-Schlüssel wird lokal in einer separaten Einstellungsdatei
-              abgelegt und vom Android-Cloud-Backup ausgeschlossen.
+              werden Sprache (als kurzzeitig im App-Cache erstellte Audiodatei, die direkt nach der
+              Transkription wieder gelöscht wird) oder Text direkt an den gewählten Anbieter (Google
+              Gemini, Groq oder OpenAI) gesendet. Es findet keine dauerhafte Speicherung von
+              Sprachaufnahmen statt. Der eingetragene API-Schlüssel wird lokal in einer separaten
+              Einstellungsdatei abgelegt und vom Android-Cloud-Backup ausgeschlossen.
             </li>
           </ul>
           <div class="callout">
@@ -441,9 +443,11 @@
           </div>
           <ul>
             <li>
-              <strong>Spracheingabe &amp; Vorlesen (TTS):</strong> Sprachdiktate und Vorlesefunktionen
-              nutzen den auf dem jeweiligen Android-Gerät systemseitig konfigurierten Sprach- bzw.
-              Text-to-Speech-Dienst.
+              <strong>Spracheingabe &amp; Vorlesen (TTS):</strong> Im Standardbetrieb (ohne eigenen
+              API-Key) nutzen Sprachdiktate den auf dem jeweiligen Android-Gerät systemseitig
+              konfigurierten Sprachdienst; SketchMyMind speichert dabei keine Audiodateien und lädt
+              selbst kein Audio auf eigene Server hoch. Vorlesefunktionen nutzen den lokalen
+              Text-to-Speech-Dienst des Geräts.
             </li>
             <li>
               <strong>Teilen &amp; Export (PNG / PDF):</strong> Projekt-Skizzen, Mindmaps, Timelines,
@@ -658,9 +662,10 @@
             <li>
               <strong>Bring Your Own API Key (Gemini, Groq, OpenAI):</strong>
               Only when a user deliberately selects an external provider and supplies their own API key
-              is audio or text transmitted directly to that chosen provider (Google Gemini, Groq, or
-              OpenAI). The API key is stored locally in a dedicated preference file excluded from Android
-              Cloud Backup.
+              is audio (recorded temporarily in the app cache and deleted immediately after
+              transcription) or text transmitted directly to that chosen provider (Google Gemini, Groq,
+              or OpenAI). Voice recordings are not stored permanently. The API key is stored locally in
+              a dedicated preference file excluded from Android Cloud Backup.
             </li>
           </ul>
           <div class="callout">
@@ -676,8 +681,10 @@
           </div>
           <ul>
             <li>
-              <strong>Voice Dictation &amp; Read-Aloud (TTS):</strong> Voice input and text-to-speech
-              features use the Android speech recognition and TTS services configured on the device.
+              <strong>Voice Dictation &amp; Read-Aloud (TTS):</strong> By default (without a user-provided
+              API key), voice dictation uses the Android speech recognition service configured on the
+              device; SketchMyMind neither stores audio recordings nor uploads audio to own servers.
+              Read-aloud features use the device's Text-to-Speech service.
             </li>
             <li>
               <strong>Sharing &amp; Export (PNG / PDF):</strong> Project sketches, mindmaps, timelines,
