@@ -146,12 +146,67 @@
     <h1>Datenschutzerklärung &amp; Impressum</h1>
     <p>
       <strong>App-Name:</strong> WarmUp – Warme Orte &amp; Winter-Guide<br />
-      <strong>Paketname (Application ID):</strong> <code>com.lilapause.warumup</code><br />
-      <strong>Stand:</strong> November 2026
+      <strong>Stand:</strong> Dezember 2026
     </p>
 
-    <h2>1. Verantwortliche Stelle &amp; Kontakt (Impressum gem. § 5 DDG)</h2>
-    <p>Verantwortlich für die Datenverarbeitung im Zusammenhang mit der Android-App <strong>WarmUp</strong> (<code>com.lilapause.warumup</code>) im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
+    <h2>1. Grundsätze der Datenverarbeitung &amp; Altersgrenze</h2>
+    <p>Der Schutz Ihrer personenbezogenen Daten hat für uns höchste Priorität. Die App <strong>WarmUp</strong> erfordert <strong>keine Registrierung</strong> und kein Nutzerkonto. Wir betreiben keine eigenen Server zur Speicherung von Nutzerprofilen, Suchverläufen oder Bewegungsdaten.</p>
+    <p>Das Angebot von WarmUp richtet sich an Erwachsene und Jugendliche ab 16 Jahren und ist nicht speziell für Kinder unter 16 Jahren bestimmt.</p>
+
+    <h2>2. Standortdaten (GPS / Netzwerkstandort)</h2>
+    <p>Die App fragt optional die Berechtigung zum Zugriff auf den Gerätestandort ausschließlich im Vordergrund an (<code>ACCESS_FINE_LOCATION</code> bzw. <code>ACCESS_COARSE_LOCATION</code>).</p>
+    <ul>
+      <li><strong>Zweck der Verarbeitung:</strong> Ihr Standort wird ausschließlich verwendet, um Ihre Position auf der Karte darzustellen, warme Orte (z.&nbsp;B. Cafés &amp; Bäckereien, Thermen &amp; Saunen, Hallenbäder, Lokale mit Kaminfeuer, Kinos &amp; Theater, Museen, Bibliotheken, Einkaufspassagen sowie Weihnachtsmärkte) in Ihrer Umgebung zu finden sowie Fuß-, Rad- und Autorouten zu berechnen.</li>
+      <li><strong>Keine Hintergrund-Ortung &amp; keine Speicherung:</strong> Der Standort wird nur ermittelt, solange die App aktiv im Vordergrund genutzt wird. Ihre Koordinaten werden niemals auf eigenen Servern gespeichert oder an Datenhändler weitergegeben.</li>
+      <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO (Ihre ausdrückliche Freigabe über den Android-Berechtigungsdialog) sowie Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der von Ihnen angeforderten Karten- und Routing-Funktion). Sie können die Standortberechtigung jederzeit in den Android-Systemeinstellungen widerrufen.</li>
+    </ul>
+
+    <h2>3. Karten-, Such-, Bild- &amp; Routingdienste (Open Data)</h2>
+    <p>Um interaktive Karten, Ortssuchen, Weihnachtsmarkt-Infos und Routenberechnungen kostenlos bereitzustellen, verbindet sich die App direkt über verschlüsseltes HTTPS mit öffentlichen Open-Data-Schnittstellen:</p>
+    <ul>
+      <li><strong>Kartenkacheln (Map Tiles):</strong> <code>tile.openstreetmap.de</code>, <code>tile.openstreetmap.org</code>, <code>tile.openstreetmap.fr/hot</code>, <code>tile.opentopomap.org</code></li>
+      <li><strong>Suche nach warmen Orten (POIs &amp; Geocoding):</strong> OpenStreetMap API (<code>api.openstreetmap.org</code>), Nominatim (<code>nominatim.openstreetmap.org</code>), Overpass API (<code>overpass.openstreetmap.fr</code>, <code>overpass-api.de</code>, <code>lz4.overpass-api.de</code>, <code>overpass.osm.ch</code>) sowie Komoot Photon (<code>photon.komoot.io</code>)</li>
+      <li><strong>Weihnachtsmärkte &amp; Vorschaubilder:</strong> Wikidata SPARQL (<code>query.wikidata.org</code>) und Wikimedia Commons / Wikipedia (<code>upload.wikimedia.org</code>) der Wikimedia Foundation, Inc.</li>
+      <li><strong>Routenberechnung (Fuß, Fahrrad, Auto):</strong> OSRM / FOSSGIS e.V. (<code>routing.openstreetmap.de</code>, <code>router.project-osrm.org</code>)</li>
+    </ul>
+    <p>Bei diesen Abrufen werden technisch bedingt Ihre IP-Adresse sowie der aktuell sichtbare Kartenausschnitt bzw. Start- und Zielkoordinaten an den jeweiligen Dienst übertragen (Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO). Weitere Hinweise finden Sie in den Datenschutzrichtlinien der OpenStreetMap Foundation (<a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">osmfoundation.org/wiki/Privacy_Policy</a>) und der Wikimedia Foundation (<a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" target="_blank" rel="noopener">foundation.wikimedia.org/wiki/Policy:Privacy_policy</a>).</p>
+
+    <h2>4. Werbung (Google AdMob)</h2>
+    <p>Um die App kostenlos anbieten zu können, zeigt WarmUp Banner- und gelegentliche Vollbild-Werbeanzeigen (Interstitials) über <strong>Google AdMob</strong> an (Anbieter im EWR: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland).</p>
+    <ul>
+      <li><strong>Keine Werbung vor Ihrer Auswahl:</strong> Bevor Sie beim ersten Start im Einwilligungsdialog eine Entscheidung treffen, wird das Google-AdMob-SDK nicht initialisiert und es werden keinerlei Anzeigen geladen.</li>
+      <li><strong>Verarbeitete Daten:</strong> Nach Ihrer Entscheidung kann Google AdMob die Werbe-ID Ihres Endgeräts (<code>AD_ID</code>), Ihre IP-Adresse, technische Geräteinformationen sowie Anzeigen-Interaktionen verarbeiten, um Werbung auszuspielen, Reichweiten zu messen und Missbrauch zu verhindern.</li>
+      <li><strong>Wahlfreiheit &amp; Widerruf:</strong> Sie entscheiden im Einwilligungsdialog sowie jederzeit nachträglich in der App (über <strong>ⓘ → Rechtliches &amp; Datenschutz</strong> oder über <em>WERBUNG • DATENSCHUTZ</em> am Werbebanner), ob Sie <strong>personalisierte Werbung</strong> zulassen oder nur <strong>nicht-personalisierte Basis-Werbung (<code>npa=1</code>)</strong> erhalten möchten. Zusätzlich können Sie Ihre Werbe-ID in den Android-Einstellungen unter <em>Google → Werbung</em> zurücksetzen oder löschen.</li>
+      <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO i.&nbsp;V.&nbsp;m. § 25 Abs. 1 TDDDG (Ihre freiwillige Einwilligung; jederzeit mit Wirkung für die Zukunft widerrufbar gemäß Art. 7 Abs. 3 DSGVO) sowie hinsichtlich technisch erforderlicher Anzeigenauslieferung Art. 6 Abs. 1 lit. f DSGVO. Weitere Infos: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</li>
+    </ul>
+
+    <h2>5. Freiwillige Unterstützung &amp; Google Play Dienste</h2>
+    <ul>
+      <li><strong>Freiwillige Einmal-Käufe (Google Play Billing):</strong> Im Bereich <em>„WarmUp unterstützen ☕“</em> können Sie die Entwicklung freiwillig durch einmalige In-App-Käufe unterstützen (<em>Heißer Espresso</em>, <em>Heiße Schokolade</em> oder <em>Winter-Glühwein</em>). Damit wird die App zugleich dauerhaft werbefrei. Die Zahlungsabwicklung erfolgt ausschließlich verschlüsselt über Google Play Billing (Google Ireland Limited); wir erhalten lediglich ein Kauf-Token zur Freischaltung und niemals Zugriff auf Name, Anschrift oder Zahlungsdaten (Art. 6 Abs. 1 lit. b DSGVO).</li>
+      <li><strong>Bewertung &amp; App-Updates (Google Play Core):</strong> Über die integrierten Funktionen <em>Google Play In-App Review</em> (nur auf Ihren Wunsch) und <em>Google Play In-App Updates</em> prüft bzw. öffnet die App die native Play-Store-Ansicht zur Bewertung oder zum Aktualisieren der App.</li>
+    </ul>
+
+    <h2>6. Datenübermittlung in Drittländer</h2>
+    <p>Bei der Nutzung von Google AdMob / Google Play (Google LLC, USA) sowie Wikimedia Commons / Wikidata (Wikimedia Foundation, Inc., USA) kann eine Verarbeitung von Daten auf Servern in den USA stattfinden. Für Datenübermittlungen aus dem EWR stützen sich diese Anbieter auf das EU-US Data Privacy Framework (Angemessenheitsbeschluss der EU-Kommission) bzw. auf EU-Standardvertragsklauseln gemäß Art. 44 ff. DSGVO.</p>
+
+    <h2>7. Externe Links &amp; externe Navigations-Apps</h2>
+    <p>Wenn Sie in den Ortsdetails eine hinterlegte Website, einen Wikipedia-Artikel oder die Schaltfläche <em>„Maps“</em> / <em>„Navi starten“</em> antippen, verlassen Sie WarmUp und öffnen eine externe Website (z.&nbsp;B. OpenStreetMap, Wikipedia oder Anbieterseiten) bzw. eine installierte Karten-App (z.&nbsp;B. Google Maps). Für die dortige Datenverarbeitung gilt ausschließlich die Datenschutzerklärung des jeweiligen externen Anbieters.</p>
+
+    <h2>8. Lokale Speicherung &amp; automatisches Löschen von Suchdaten</h2>
+    <ul>
+      <li><strong>Automatisches Löschen aller Ortssuchen beim Schließen:</strong> Gefundene Orte, Suchanfragen und Routenberechnungen werden nur während der aktiven Sitzung im Arbeitsspeicher gehalten und beim Schließen bzw. Neustarten der App vollständig gelöscht. Es verbleibt kein dauerhafter Suchverlauf.</li>
+      <li><strong>Lokale Einstellungen &amp; Backup-Ausschluss:</strong> Nur Ihre App-Einstellungen (gewählte Sprache, aktive Filterkategorien, Werbe-Einwilligung und Werbefrei-Status) werden lokal im geschützten App-Speicher abgelegt. Die Datei mit Ihrer Werbe-Einwilligung ist vom Android Cloud- und Geräte-Backup ausgeschlossen, sodass nach einer Neuinstallation stets erneut gefragt wird.</li>
+      <li><strong>Temporärer Karten-Cache:</strong> Geladene Kartenkacheln werden vorübergehend im regulären Android-App-Cache (<code>cacheDir</code>) zwischengespeichert und können jederzeit über die Android-App-Einstellungen geleert werden.</li>
+    </ul>
+
+    <h2>9. Urheberrechts- und Lizenzhinweise</h2>
+    <p>Karten- und Geodaten stammen von <strong>© OpenStreetMap-Mitwirkenden</strong> unter der Lizenz <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Open Data Commons Open Database License (ODbL)</a>. Zusatzinformationen und Bilder zu Weihnachtsmärkten stammen von <strong>Wikidata</strong> (CC0 1.0) und <strong>Wikimedia Commons</strong> (jeweilige freie Lizenz, u.&nbsp;a. CC-BY-SA).</p>
+
+    <h2>10. Ihre Betroffenenrechte (DSGVO) &amp; Beschwerderecht</h2>
+    <p>Sie haben gemäß Art. 15–21 DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit (Art. 20 DSGVO) sowie Widerspruch. Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3 DSGVO). Zudem steht Ihnen gemäß Art. 77 DSGVO ein Beschwerderecht bei einer Datenschutzaufsichtsbehörde zu (z.&nbsp;B. Bayerisches Landesamt für Datenschutzaufsicht – BayLDA, <a href="https://www.lda.bayern.de" target="_blank" rel="noopener">www.lda.bayern.de</a>). Sämtliche lokal gespeicherten Einstellungen können Sie außerdem jederzeit selbst durch Löschen der App-Daten oder Deinstallation entfernen.</p>
+
+    <h2>11. Verantwortliche Stelle &amp; Kontakt (Impressum gem. § 5 DDG)</h2>
+    <p>Verantwortlich für die Datenverarbeitung im Zusammenhang mit der App <strong>WarmUp</strong> im Sinne der DSGVO sowie Anbieterkennzeichnung gemäß § 5 Digitale-Dienste-Gesetz (DDG):</p>
     <div class="contact-box">
       <strong>Tanja Reize</strong><br />
       Wilhelm-Busch Str. 41<br />
@@ -159,52 +214,6 @@
       Deutschland<br /><br />
       <strong>E-Mail:</strong> <a href="mailto:tanjareize@web.de">tanjareize@web.de</a>
     </div>
-
-    <h2>2. Grundsätze der Datenverarbeitung</h2>
-    <p>Der Schutz Ihrer personenbezogenen Daten hat für uns höchste Priorität. Die App <strong>WarmUp</strong> erfordert <strong>keine Registrierung</strong> und kein Nutzerkonto. Wir betreiben keine eigenen Server zur Speicherung von Nutzerprofilen oder Bewegungsdaten.</p>
-
-    <h2>3. Standortdaten (GPS / Netzwerkstandort)</h2>
-    <p>Die App fragt optional die Berechtigung zum Zugriff auf den Gerätestandort im Vordergrund an (<code>android.permission.ACCESS_FINE_LOCATION</code> und <code>android.permission.ACCESS_COARSE_LOCATION</code>).</p>
-    <ul>
-      <li><strong>Zweck der Verarbeitung:</strong> Ihr Standort wird ausschließlich verwendet, um Ihre eigene Position auf der Karte darzustellen, warme Orte im Winter (z. B. Cafés &amp; Bäckereien, Thermen &amp; Saunen, Hallenbäder, Lokale mit Kaminfeuer, Kinos &amp; Theater, Museen, Bibliotheken und Einkaufspassagen) in Ihrer unmittelbaren Umgebung zu finden sowie Fuß-, Rad- und Autorouten zu berechnen.</li>
-      <li><strong>Keine Hintergrund-Ortung &amp; keine Speicherung:</strong> Der Standort wird nur ermittelt, während Sie die App aktiv nutzen. Ihre GPS-Koordinaten werden niemals auf Servern der Entwicklerin gespeichert oder an Datenhändler weitergegeben.</li>
-      <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO (Ihre Einwilligung über den Android-Berechtigungsdialog) sowie Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der angeforderten App-Funktion). Sie können die Standortberechtigung jederzeit in den Android-Systemeinstellungen widerrufen.</li>
-    </ul>
-
-    <h2>4. Karten-, Such- und Routingdienste (OpenStreetMap)</h2>
-    <p>Um Ihnen interaktive Karten, Ortssuchen und Routenberechnungen kostenlos zur Verfügung zu stellen, lädt die App Daten direkt über HTTPS von öffentlichen Open-Data-Servern des OpenStreetMap-Ökosystems:</p>
-    <ul>
-      <li><strong>Kartenkacheln (Map Tiles):</strong> <code>tile.openstreetmap.org</code>, <code>tile.openstreetmap.de</code>, <code>basemaps.cartocdn.com</code>, <code>tile.opentopomap.org</code></li>
-      <li><strong>Suche nach warmen Orten (POIs):</strong> Overpass API (<code>overpass-api.de</code>, <code>overpass.kumi.systems</code>) sowie OpenStreetMap API (<code>api.openstreetmap.org</code>)</li>
-      <li><strong>Adress- und Ortssuche (Geocoding):</strong> Komoot Photon (<code>photon.komoot.io</code>) sowie Nominatim (<code>nominatim.openstreetmap.org</code>)</li>
-      <li><strong>Routenberechnung (Fuß, Fahrrad, Auto):</strong> OSRM / FOSSGIS e.V. (<code>routing.openstreetmap.de</code>, <code>router.project-osrm.org</code>)</li>
-    </ul>
-    <p>Bei diesen Abrufen werden technisch bedingt Ihre IP-Adresse sowie der aktuell sichtbare Kartenausschnitt bzw. die Start- und Zielkoordinaten der gewählten Route an den jeweiligen Kartendienst übertragen (Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO). Weitere Informationen zum Datenschutz der OpenStreetMap Foundation finden Sie unter <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">https://osmfoundation.org/wiki/Privacy_Policy</a>.</p>
-
-    <h2>5. Werbung (Google AdMob)</h2>
-    <p>Um die App kostenlos anbieten und weiterentwickeln zu können, blendet WarmUp Werbeanzeigen über den Dienst <strong>Google AdMob</strong> ein (Anbieter in der EU/EWR: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland).</p>
-    <ul>
-      <li><strong>Verarbeitete Daten:</strong> Google AdMob kann die Werbe-ID Ihres Endgeräts (<code>com.google.android.gms.permission.AD_ID</code>), Ihre ungefähre IP-Adresse, technische Geräteinformationen sowie Interaktionen mit eingeblendeten Anzeigen verarbeiten, um Werbung auszuspielen, die Anzeigenleistung zu messen und Klickbetrug zu verhindern.</li>
-      <li><strong>Wahlfreiheit &amp; Widerruf (DSGVO):</strong> Sie können beim ersten App-Start sowie jederzeit nachträglich innerhalb der App (über das Info-Symbol <strong>ⓘ</strong> &rarr; <em>Datenschutz &amp; Impressum</em> oder direkt über den Link <em>Werbung • Datenschutz</em> am Werbebanner) frei entscheiden, ob Sie <strong>personalisierte Werbung</strong> zulassen oder ausschließlich <strong>unpersonalisierte Werbung (<code>npa=1</code>)</strong> erhalten möchten. Zudem können Sie die Werbe-ID jederzeit in den Android-Systemeinstellungen unter <em>Google &rarr; Werbung</em> zurücksetzen oder löschen.</li>
-      <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO (Einwilligung für personalisierte Werbung) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Finanzierung der kostenlosen App durch unpersonalisierte Anzeigen).</li>
-      <li><strong>Datenschutzerklärung von Google:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
-    </ul>
-
-    <h2>6. Freiwillige Spenden &amp; In-App-Käufe (Google Play Billing)</h2>
-    <p>Im Bereich <em>„WarmUp unterstützen ☕"</em> bietet die App die Möglichkeit, die Weiterentwicklung durch freiwillige Einmal-Zahlungen (z. B. Heißer Espresso, Heiße Schokolade oder einen frei wählbaren Wunschbetrag) zu unterstützen.</p>
-    <ul>
-      <li>Die gesamte Zahlungsabwicklung erfolgt direkt und verschlüsselt über <strong>Google Play Billing</strong> (Google Ireland Limited, <code>com.android.vending.BILLING</code>).</li>
-      <li>Wir erhalten von Google lediglich eine anonymisierte Bestätigung über die erfolgreiche Transaktion (Produkt-ID / Kauf-Token), jedoch zu keinem Zeitpunkt Zugriff auf Ihren Namen, Ihre Anschrift oder Ihre Bank-, PayPal- oder Kreditkartendaten.</li>
-    </ul>
-
-    <h2>7. Lokale Speicherung auf Ihrem Gerät (Cache &amp; Einstellungen)</h2>
-    <p>Die App speichert Ihre gewählte Spracheinstellung (Deutsch/Englisch), Ihre Datenschutz-Präferenz für Werbeanzeigen sowie den zuletzt geladenen Kartenausschnitt lokal im geschützten App-Speicher Ihres Smartphones. Diese Daten verbleiben ausschließlich auf Ihrem Gerät und werden automatisch gelöscht, sobald Sie den App-Speicher leeren oder die App deinstallieren.</p>
-
-    <h2>8. Urheberrechts- und Lizenzhinweise (OpenStreetMap ODbL)</h2>
-    <p>Die in der App verwendeten Karten- und Standortdaten stammen von <strong>© OpenStreetMap-Mitwirkenden (OpenStreetMap contributors)</strong> und stehen unter der Lizenz <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Open Data Commons Open Database License (ODbL)</a>.</p>
-
-    <h2>9. Ihre Betroffenenrechte (DSGVO) &amp; Datenlöschung</h2>
-    <p>Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen (Art. 15–21 DSGVO) jederzeit das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung sowie Widerspruch. Da wir keinerlei personenbezogene Nutzerkonten oder Serverdatenbanken führen, können Sie sämtliche lokal in der App gespeicherten Daten jederzeit selbstständig löschen, indem Sie die App deinstallieren oder in den Android-Einstellungen unter <em>Apps &rarr; WarmUp &rarr; Speicher</em> die Daten löschen. Bei Fragen erreichen Sie uns jederzeit unter <a href="mailto:tanjareize@web.de">tanjareize@web.de</a>.</p>
   </div>
 
   <!-- ==================== ENGLISH VERSION ==================== -->
@@ -212,12 +221,67 @@
     <h1>Privacy Policy &amp; Legal Notice</h1>
     <p>
       <strong>App Name:</strong> WarmUp – Cozy Winter Places &amp; Guide<br />
-      <strong>Package Name (Application ID):</strong> <code>com.lilapause.warumup</code><br />
-      <strong>Last Updated:</strong> November 2026
+      <strong>Last Updated:</strong> December 2026
     </p>
 
-    <h2>1. Controller &amp; Contact Information (Legal Notice / Impressum)</h2>
-    <p>The controller responsible for data processing in connection with the Android application <strong>WarmUp</strong> (<code>com.lilapause.warumup</code>) under the General Data Protection Regulation (GDPR) is:</p>
+    <h2>1. General Principles &amp; Age Scope</h2>
+    <p>Protecting your privacy is our highest priority. <strong>WarmUp</strong> requires <strong>no registration</strong> and no user account. We do not operate our own servers to store user profiles, search histories, or location tracks.</p>
+    <p>WarmUp is intended for users aged 16 and older and is not directed at children under 16.</p>
+
+    <h2>2. Location Data (GPS / Network Location)</h2>
+    <p>The app optionally requests foreground location permissions (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>).</p>
+    <ul>
+      <li><strong>Purpose of Processing:</strong> Your device location is used exclusively to show your current position on the map, find nearby warm places (such as cafés &amp; bakeries, thermal baths &amp; saunas, indoor pools, fireplace eateries, cinemas &amp; theaters, museums, libraries, shopping arcades, and Christmas markets), and calculate walking, cycling, or driving routes.</li>
+      <li><strong>No Background Tracking &amp; No Server Storage:</strong> Location data is only accessed while the app is open in the foreground. Your coordinates are never stored on developer servers or sold to third parties.</li>
+      <li><strong>Legal Basis:</strong> Art. 6(1)(a) GDPR (your explicit consent via the Android permission prompt) and Art. 6(1)(b) GDPR (providing the requested map and routing functionality). You can revoke location permissions at any time in your Android settings.</li>
+    </ul>
+
+    <h2>3. Map, Search, Image &amp; Routing Services (Open Data)</h2>
+    <p>To display interactive map tiles, search spots, load Christmas market details, and calculate routes, the app connects directly via HTTPS to public open-data providers:</p>
+    <ul>
+      <li><strong>Map Tiles:</strong> <code>tile.openstreetmap.de</code>, <code>tile.openstreetmap.org</code>, <code>tile.openstreetmap.fr/hot</code>, <code>tile.opentopomap.org</code></li>
+      <li><strong>POI Search &amp; Geocoding:</strong> OpenStreetMap API (<code>api.openstreetmap.org</code>), Nominatim (<code>nominatim.openstreetmap.org</code>), Overpass API (<code>overpass.openstreetmap.fr</code>, <code>overpass-api.de</code>, <code>lz4.overpass-api.de</code>, <code>overpass.osm.ch</code>), and Komoot Photon (<code>photon.komoot.io</code>)</li>
+      <li><strong>Christmas Markets &amp; Images:</strong> Wikidata SPARQL (<code>query.wikidata.org</code>) and Wikimedia Commons / Wikipedia (<code>upload.wikimedia.org</code>) operated by the Wikimedia Foundation, Inc.</li>
+      <li><strong>Route Calculation (Walking, Cycling, Driving):</strong> OSRM / FOSSGIS e.V. (<code>routing.openstreetmap.de</code>, <code>router.project-osrm.org</code>)</li>
+    </ul>
+    <p>For technical delivery, your IP address and the currently visible map bounding box or route coordinates are transmitted to the respective service (Legal basis: Art. 6(1)(b) GDPR). Please see the privacy policies of the OpenStreetMap Foundation (<a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">osmfoundation.org/wiki/Privacy_Policy</a>) and Wikimedia Foundation (<a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" target="_blank" rel="noopener">foundation.wikimedia.org/wiki/Policy:Privacy_policy</a>).</p>
+
+    <h2>4. Advertising (Google AdMob)</h2>
+    <p>To offer WarmUp free of charge, the app displays banner ads and occasional interstitial ads via <strong>Google AdMob</strong> (provided in the EEA by Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland).</p>
+    <ul>
+      <li><strong>No Ads Loaded Before Your Choice:</strong> Before you make a choice in the initial consent dialog, Google AdMob is not initialized and no ad requests are sent.</li>
+      <li><strong>Processed Data:</strong> Once selected, Google AdMob may process your device's Advertising ID (<code>AD_ID</code>), IP address, technical device information, and ad interactions to deliver ads, measure performance, and prevent fraud.</li>
+      <li><strong>Your Choice &amp; Withdrawal:</strong> On first launch and anytime later (via <strong>ⓘ → Legal &amp; Privacy</strong> or the <em>AD • PRIVACY</em> link above the banner), you can freely choose between <strong>personalized ads</strong> and <strong>non-personalized basic ads (<code>npa=1</code>)</strong>. You can also reset or delete your Advertising ID under <em>Android Settings → Google → Ads</em>.</li>
+      <li><strong>Legal Basis:</strong> Art. 6(1)(a) GDPR and § 25(1) TDDDG (your voluntary consent, revocable anytime for the future under Art. 7(3) GDPR) as well as Art. 6(1)(f) GDPR for technical delivery of basic ads. Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</li>
+    </ul>
+
+    <h2>5. Voluntary Support &amp; Google Play Services</h2>
+    <ul>
+      <li><strong>Optional One-Time In-App Purchases (Google Play Billing):</strong> In the <em>"Support WarmUp ☕"</em> dialog, users can optionally support app development with a one-time purchase (<em>Hot Espresso</em>, <em>Hot Chocolate</em>, or <em>Winter Mulled Wine</em>), which also unlocks permanent ad-free mode. All payments are processed securely by Google Play Billing (Google Ireland Limited); we only receive a purchase confirmation token and never receive your name, billing address, or payment details (Art. 6(1)(b) GDPR).</li>
+      <li><strong>In-App Review &amp; Updates (Google Play Core):</strong> When requested by the user or on app start, Google Play In-App Review and In-App Updates interact with the Google Play Store to let you rate the app or check for updates.</li>
+    </ul>
+
+    <h2>6. International Data Transfers</h2>
+    <p>When using Google AdMob / Google Play (Google LLC, USA) or Wikidata / Wikimedia Commons (Wikimedia Foundation, Inc., USA), data may be processed on servers in the United States. Where data is transferred outside the EEA, these providers rely on the EU-US Data Privacy Framework or Standard Contractual Clauses pursuant to Art. 44 et seq. GDPR.</p>
+
+    <h2>7. External Links &amp; Navigation Apps</h2>
+    <p>Tapping an external venue website, Wikipedia article, or the <em>"Maps"</em> / <em>"Start Nav"</em> buttons leaves WarmUp and opens an external webpage or navigation app (such as Google Maps or OpenStreetMap Web). Their respective privacy policies apply.</p>
+
+    <h2>8. Local Storage &amp; Automatic Erasure of Search Data</h2>
+    <ul>
+      <li><strong>Automatic Erasure When Closing the App:</strong> Discovered places, search queries, and calculated routes are kept in memory only during your active session and are automatically deleted when the app closes or restarts. No persistent spot search history is kept.</li>
+      <li><strong>Local Preferences &amp; Backup Exclusion:</strong> Only your preferences (language, active filter categories, ad consent choice, and ad-free status) are stored in app-private storage. Advertising consent preferences are excluded from Android cloud/device backup so fresh installations always request consent anew.</li>
+      <li><strong>Temporary Tile Cache:</strong> Map tiles are cached temporarily in Android's standard app cache (<code>cacheDir</code>) and can be cleared anytime in Android Settings.</li>
+    </ul>
+
+    <h2>9. Copyright &amp; Open-Data Attribution</h2>
+    <p>Map and POI data are provided by <strong>© OpenStreetMap contributors</strong> under the <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Open Data Commons Open Database License (ODbL)</a>. Additional Christmas market details and thumbnails come from <strong>Wikidata</strong> (CC0 1.0) and <strong>Wikimedia Commons</strong> (free licenses such as CC-BY-SA).</p>
+
+    <h2>10. Your GDPR Rights &amp; Right to Complain</h2>
+    <p>Under Articles 15–21 GDPR, you have rights to access, rectification, erasure, restriction of processing, data portability (Art. 20), and objection, as well as the right to withdraw consent anytime (Art. 7(3) GDPR) and to lodge a complaint with a supervisory authority (Art. 77 GDPR, e.g., BayLDA at <a href="https://www.lda.bayern.de" target="_blank" rel="noopener">www.lda.bayern.de</a>). You can also erase all local app data anytime by clearing storage or uninstalling WarmUp.</p>
+
+    <h2>11. Controller &amp; Contact Information (Legal Notice / Impressum)</h2>
+    <p>Data controller responsible for processing in connection with <strong>WarmUp</strong> under the GDPR and statutory notice pursuant to § 5 German Digital Services Act (DDG):</p>
     <div class="contact-box">
       <strong>Tanja Reize</strong><br />
       Wilhelm-Busch Str. 41<br />
@@ -225,55 +289,10 @@
       Germany<br /><br />
       <strong>Email:</strong> <a href="mailto:tanjareize@web.de">tanjareize@web.de</a>
     </div>
-
-    <h2>2. General Principles of Data Processing</h2>
-    <p>Protecting your privacy is our highest priority. <strong>WarmUp</strong> requires <strong>no user registration</strong> and no user account. We do not operate our own servers to store user profiles or location histories.</p>
-
-    <h2>3. Location Data (GPS / Network Location)</h2>
-    <p>The app optionally requests foreground location permissions (<code>android.permission.ACCESS_FINE_LOCATION</code> and <code>android.permission.ACCESS_COARSE_LOCATION</code>).</p>
-    <ul>
-      <li><strong>Purpose of Processing:</strong> Your device location is used exclusively to show your current position on the map, find nearby warm places in winter (such as cafés &amp; bakeries, thermal baths &amp; saunas, indoor pools, fireplace eateries, cinemas &amp; theaters, museums, libraries, and shopping arcades), and calculate walking, cycling, or driving routes.</li>
-      <li><strong>No Background Tracking &amp; No Server Storage:</strong> Location data is only accessed while the app is open in the foreground. Your GPS coordinates are never stored on developer servers or sold to third parties.</li>
-      <li><strong>Legal Basis:</strong> Art. 6(1)(a) GDPR (your consent via the Android permission prompt) and Art. 6(1)(b) GDPR (providing the requested app functionality). You can revoke location permissions at any time in your Android device settings.</li>
-    </ul>
-
-    <h2>4. Map, Search &amp; Routing Services (OpenStreetMap)</h2>
-    <p>To display interactive map tiles, search addresses, and calculate routes, the app connects directly via HTTPS to public Open-Data services of the OpenStreetMap ecosystem:</p>
-    <ul>
-      <li><strong>Map Tiles:</strong> <code>tile.openstreetmap.org</code>, <code>tile.openstreetmap.de</code>, <code>basemaps.cartocdn.com</code>, <code>tile.opentopomap.org</code></li>
-      <li><strong>POI Search (Warm Winter Spots):</strong> Overpass API (<code>overpass-api.de</code>, <code>overpass.kumi.systems</code>) and OpenStreetMap API (<code>api.openstreetmap.org</code>)</li>
-      <li><strong>Location &amp; Address Search (Geocoding):</strong> Komoot Photon (<code>photon.komoot.io</code>) and Nominatim (<code>nominatim.openstreetmap.org</code>)</li>
-      <li><strong>Route Calculation (Walking, Cycling, Driving):</strong> OSRM / FOSSGIS e.V. (<code>routing.openstreetmap.de</code>, <code>router.project-osrm.org</code>)</li>
-    </ul>
-    <p>When making these requests, your IP address and the currently visible map bounding box or route coordinates are technically transmitted to the respective service provider (Legal basis: Art. 6(1)(b) GDPR). For more details, please refer to the OpenStreetMap Foundation Privacy Policy: <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">https://osmfoundation.org/wiki/Privacy_Policy</a>.</p>
-
-    <h2>5. Advertising (Google AdMob)</h2>
-    <p>To keep WarmUp free of charge, we display advertisements via <strong>Google AdMob</strong> (provided in the EU/EEA by Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland).</p>
-    <ul>
-      <li><strong>Processed Data:</strong> Google AdMob may process your device's Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>), approximate IP address, technical device information, and ad interactions to serve ads, measure ad performance, and prevent fraud.</li>
-      <li><strong>Your Choice &amp; Opt-Out (GDPR):</strong> On first launch and at any time within the app (via the Info icon <strong>ⓘ</strong> &rarr; <em>Privacy &amp; Imprint</em> or via the <em>Ad • Privacy</em> link on the banner), you can freely toggle between <strong>personalized ads</strong> and <strong>non-personalized ads (<code>npa=1</code>)</strong>. You can also reset or delete your Advertising ID at any time in your Android system settings under <em>Google &rarr; Ads</em>.</li>
-      <li><strong>Google Privacy Policy:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
-    </ul>
-
-    <h2>6. Voluntary Donations &amp; In-App Purchases (Google Play Billing)</h2>
-    <p>In the <em>"Support WarmUp ☕"</em> section, users can voluntarily support app development via one-time in-app purchases (e.g., Hot Espresso, Hot Chocolate, or a custom amount).</p>
-    <ul>
-      <li>All payment transactions are processed directly and securely by <strong>Google Play Billing</strong> (Google Ireland Limited, <code>com.android.vending.BILLING</code>).</li>
-      <li>We only receive an anonymized confirmation token from Google Play and never have access to your name, billing address, bank account, or credit card details.</li>
-    </ul>
-
-    <h2>7. Local Device Storage (Cache &amp; Preferences)</h2>
-    <p>The app stores your selected language (German/English), your ad personalization preference, and the most recently loaded map spots locally on your device. This data remains strictly on your device and is automatically erased when you clear the app storage or uninstall the app.</p>
-
-    <h2>8. Copyright &amp; Open-Data Attribution (ODbL)</h2>
-    <p>Map data and point-of-interest information are provided by <strong>© OpenStreetMap contributors</strong> and licensed under the <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Open Data Commons Open Database License (ODbL)</a>.</p>
-
-    <h2>9. Your Rights &amp; Data Deletion</h2>
-    <p>Under applicable data protection laws (GDPR), you have the right to access, rectification, erasure, restriction of processing, and objection. Because we do not maintain user accounts or server databases, you can delete all locally stored app data at any time by clearing the app storage in your Android settings or uninstalling WarmUp. If you have any questions regarding privacy, please contact us at <a href="mailto:tanjareize@web.de">tanjareize@web.de</a>.</p>
   </div>
 
   <footer>
-    &copy; 2026 WarmUp (<code>com.lilapause.warumup</code>) &bull; <a href="mailto:tanjareize@web.de">tanjareize@web.de</a>
+    &copy; 2026 WarmUp &bull; <a href="mailto:tanjareize@web.de">tanjareize@web.de</a>
   </footer>
 
   <script>
