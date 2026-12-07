@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MingaGo – Datenschutzerklärung &amp; Impressum</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --primary: #0057a3;
+      --primary-soft: #e6f0fa;
+      --border: #e5e7eb;
+      --accent: #0f766e;
+      --warn-bg: #fffbeb;
+      --warn-border: #fcd34d;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --surface: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --primary: #60a5fa;
+        --primary-soft: #1e3a5f;
+        --border: #334155;
+        --accent: #34d399;
+        --warn-bg: #29200d;
+        --warn-border: #b45309;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.6rem;
+      color: var(--primary);
+    }
+
+    .brand p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--primary-soft);
+      border-radius: 10px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+      color: var(--primary);
+    }
+
+    p {
+      margin: 0 0 10px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 10px 20px;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .notice {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-top: 10px;
+      font-size: 0.94rem;
+    }
+
+    a {
+      color: var(--primary);
+    }
+
+    footer {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-top: 24px;
+    }
+
+    footer h2 {
+      margin-bottom: 10px;
+    }
+
+    .address-box {
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+
+    .meta {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 12px;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>MingaGo</h1>
+        <p data-lang="de">Datenschutzerklärung &amp; rechtliche Hinweise</p>
+        <p data-lang="en" hidden>Privacy Policy &amp; Legal Notice</p>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button type="button" id="btn-de" class="lang-btn active" onclick="setLang('de')">Deutsch</button>
+        <button type="button" id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ==================== DEUTSCH ==================== -->
+    <main data-lang="de">
+      <section class="card">
+        <span class="badge">Stand: Dezember 2026</span>
+        <h2>1. Überblick &amp; Grundprinzip</h2>
+        <p>
+          Der Schutz deiner persönlichen Daten ist uns wichtig. <strong>MingaGo</strong> ist eine unabhängige ÖPNV- und
+          Navigations-App für den Raum München (MVV, MVG &amp; Deutsche Bahn) und erfordert <strong>keine Registrierung</strong>
+          und <strong>kein Benutzerkonto</strong>.
+        </p>
+        <p>
+          Wir betreiben keine eigenen Server zur Speicherung von Nutzerprofilen. Deine App-Einstellungen, gespeicherten
+          Verbindungen (Favoriten) sowie der gewählte GPS-Modus werden ausschließlich lokal auf deinem Gerät gespeichert.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Standortdaten (GPS)</h2>
+        <p>
+          MingaGo nutzt die Standortberechtigungen (<code>ACCESS_FINE_LOCATION</code> und <code>ACCESS_COARSE_LOCATION</code>),
+          um:
+        </p>
+        <ul>
+          <li>nächstgelegene Haltestellen und Bahnhöfe zu finden, und</li>
+          <li>dich während der aktiven Routenführung per Live-Kartennavigation metergenau zu deiner Haltestelle zu führen (wahlweise im Modus „Genaue Navigation“ 1 Sek./1 m oder „Akku-schonend“ 2 Sek./5 m).</li>
+        </ul>
+        <p>
+          Der Standort wird <strong>ausschließlich bei aktiver Nutzung im Vordergrund</strong> abgefragt. Es findet kein
+          dauerhaftes Hintergrund-Tracking und keine Erstellung von Bewegungsprofilen durch uns statt. Koordinaten werden
+          nur im Rahmen der jeweiligen Routen- oder Haltestellenabfrage an die angebundenen Fahrplan- und Kartendienste
+          übermittelt. Du kannst die Standortfreigabe jederzeit in den Android-Systemeinstellungen widerrufen.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>3. Spracheingabe (ohne Mikrofon-Berechtigung der App)</h2>
+        <p>
+          MingaGo bietet eine optionale Spracheingabe für Start, Ziel, Uhrzeit und Störungen. Dabei gilt besonders:
+        </p>
+        <ul>
+          <li>MingaGo fordert <strong>keine eigene Mikrofon-Berechtigung</strong> (<code>RECORD_AUDIO</code>) an.</li>
+          <li>Beim Tippen auf das Mikrofon-Symbol öffnet sich ausschließlich der integrierte <strong>Android-Systemdialog für Spracherkennung</strong> (<code>RecognizerIntent.ACTION_RECOGNIZE_SPEECH</code>) deines Geräts (z. B. Google-Spracherkennung).</li>
+          <li>MingaGo selbst nimmt <strong>keine Audiodaten auf</strong>, speichert keine Sprachaufnahmen und lädt kein Audio auf eigene oder fremde Server hoch. Die App erhält vom Android-System lediglich den fertig erkannten Text lokal zur Durchführung deiner Verbindungssuche.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Fahrplan-, Adress- &amp; Kartendaten (Drittanbieter-APIs)</h2>
+        <p>
+          Für Live-Abfahrten, Verbindungen, Störungsmeldungen, Adresssuche und Kartenansicht ruft MingaGo Daten direkt von
+          externen Schnittstellen ab:
+        </p>
+        <ul>
+          <li><strong>MVV / MVG / Deutsche Bahn / GTFS.de:</strong> Abruf von Haltestellen, Fahrplänen, Echtzeitdaten und Störungen.</li>
+          <li><strong>OpenStreetMap / Photon (Komoot) / Nominatim:</strong> Kartenkacheln sowie Adress- und Ortssuche.</li>
+        </ul>
+        <p>
+          Dabei werden technisch bedingt deine IP-Adresse sowie deine eingegebene Suchanfrage (z. B. Haltestellenname oder
+          Koordinaten) an den jeweiligen Anbieter übermittelt (Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO zur Bereitstellung
+          der gewünschten Fahrplanauskunft).
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Werbung (Google AdMob) &amp; Einwilligung (Google UMP)</h2>
+        <p>
+          Zur Finanzierung der kostenlosen App blendet MingaGo Werbung über <strong>Google AdMob</strong> (Google Ireland Limited,
+          Gordon House, Barrow Street, Dublin 4, Irland; bzw. Google LLC, USA) ein – darunter Banner- sowie Vollbildanzeigen
+          (Interstitials).
+        </p>
+        <p>
+          Je nach deiner Einwilligung kann Google AdMob Daten wie die Android-Werbe-ID, IP-Adresse, Geräteinformationen,
+          ungefähren Standort sowie Anzeigen-Interaktionen verarbeiten, um Anzeigen auszuliefern, deren Leistung zu messen,
+          Betrug zu verhindern und – bei Zustimmung – Werbung zu personalisieren.
+        </p>
+        <p>
+          <strong>Einwilligungsverwaltung (Google UMP):</strong> Beim ersten Start der App (im EWR/UK) fragen wir deine
+          Einwilligung über die Google User Messaging Platform (UMP) ab (Art. 6 Abs. 1 lit. a DSGVO). Du kannst deine
+          Entscheidung jederzeit direkt in der App im Tab <strong>„Quellen“ → „Werbe-Einwilligung / Datenschutz ändern“</strong>
+          widerrufen oder anpassen. Weitere Informationen findest du in der
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Google</a>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Freiwillige Unterstützung (Google Play Billing)</h2>
+        <p>
+          Falls du MingaGo freiwillig über eine kleine In-App-Spende unterstützt, erfolgt die Zahlungsabwicklung vollständig
+          über <strong>Google Play Billing</strong> (Google Ireland Limited). Wir erhalten zu keinem Zeitpunkt Einblick in
+          deine Zahlungs-, Konto- oder Kreditkartendaten.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Speicherdauer &amp; deine Rechte (DSGVO)</h2>
+        <p>
+          Lokal gespeicherte Favoriten und Einstellungen verbleiben auf deinem Gerät, bis du sie in der App löschst oder die
+          App deinstallierst. Wir selbst speichern keine personenbezogenen Daten auf eigenen Servern.
+        </p>
+        <p>
+          Dir stehen nach der DSGVO grundsätzlich die Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der
+          Verarbeitung, Datenübertragbarkeit sowie Widerspruch zu. Zudem hast du das Recht, dich bei einer
+          Datenschutz-Aufsichtsbehörde zu beschweren (z. B. beim Bayerischen Landesamt für Datenschutzaufsicht – BayLDA).
+        </p>
+      </section>
+    </main>
+
+    <!-- ==================== ENGLISH ==================== -->
+    <main data-lang="en" hidden>
+      <section class="card">
+        <span class="badge">Last updated: December 2026</span>
+        <h2>1. Overview &amp; Core Principle</h2>
+        <p>
+          Protecting your privacy is important to us. <strong>MingaGo</strong> is an independent public transit and
+          navigation app for the Munich area (MVV, MVG &amp; Deutsche Bahn) and requires <strong>no registration</strong>
+          and <strong>no user account</strong>.
+        </p>
+        <p>
+          We do not operate our own servers to store user profiles. Your app settings, saved connections (favorites), and
+          selected GPS mode are stored exclusively locally on your device.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Location Data (GPS)</h2>
+        <p>
+          MingaGo uses location permissions (<code>ACCESS_FINE_LOCATION</code> and <code>ACCESS_COARSE_LOCATION</code>) to:
+        </p>
+        <ul>
+          <li>find nearby transit stops and train stations, and</li>
+          <li>guide you with meter-accurate live map navigation while walking to your stop (selectable between “Accurate Navigation” 1s/1m or “Battery Saver” 2s/5m).</li>
+        </ul>
+        <p>
+          Location is accessed <strong>only in the foreground during active use</strong>. There is no continuous background
+          tracking and we do not build movement profiles. Coordinates are transmitted only when needed to query routes or
+          nearby stops from transit and map services. You can revoke location permission at any time in your Android system settings.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>3. Voice Input (No App Microphone Permission)</h2>
+        <p>
+          MingaGo offers optional voice input for origin, destination, date/time, and service disruptions. Specifically:
+        </p>
+        <ul>
+          <li>MingaGo does <strong>not request microphone permission</strong> (<code>RECORD_AUDIO</code>).</li>
+          <li>Tapping the microphone icon launches only the built-in <strong>Android system speech recognition dialog</strong> (<code>RecognizerIntent.ACTION_RECOGNIZE_SPEECH</code>) provided by your device (e.g., Google Speech Services).</li>
+          <li>MingaGo itself does <strong>not record audio</strong>, does not store voice recordings, and does not upload audio files to any server. The app only receives the final recognized text locally to perform your transit search.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Transit, Address &amp; Map Data (Third-Party APIs)</h2>
+        <p>
+          To provide live departures, route planning, disruption alerts, address search, and maps, MingaGo fetches data
+          directly from external interfaces:
+        </p>
+        <ul>
+          <li><strong>MVV / MVG / Deutsche Bahn / GTFS.de:</strong> Stops, timetables, real-time departures, and disruptions.</li>
+          <li><strong>OpenStreetMap / Photon (Komoot) / Nominatim:</strong> Map tiles as well as address and place search.</li>
+        </ul>
+        <p>
+          For technical reasons, your IP address and your search query (e.g., stop name or coordinates) are transmitted to
+          the respective provider (legal basis: Art. 6(1)(b) GDPR for providing the requested transit information).
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Advertising (Google AdMob) &amp; Consent (Google UMP)</h2>
+        <p>
+          To keep the app free to use, MingaGo displays ads via <strong>Google AdMob</strong> (Google Ireland Limited,
+          Gordon House, Barrow Street, Dublin 4, Ireland; and Google LLC, USA), including banner and interstitial (full-screen) ads.
+        </p>
+        <p>
+          Depending on your consent, Google AdMob may process data such as the Android Advertising ID, IP address, device
+          information, approximate location, and ad interactions to serve ads, measure performance, prevent fraud, and—if
+          consented—personalize advertising.
+        </p>
+        <p>
+          <strong>Consent Management (Google UMP):</strong> When you first launch the app (in the EEA/UK), we ask for your
+          consent via Google’s User Messaging Platform (UMP) (Art. 6(1)(a) GDPR). You can change or withdraw your consent
+          at any time inside the app under <strong>“Sources” → “Change Ad &amp; Privacy Consent”</strong>. More details are
+          available in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s Privacy Policy</a>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Voluntary Support (Google Play Billing)</h2>
+        <p>
+          If you choose to support MingaGo with a voluntary in-app donation, payment processing is handled exclusively by
+          <strong>Google Play Billing</strong> (Google Ireland Limited). We never receive access to your payment or credit card details.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Data Retention &amp; Your Rights (GDPR)</h2>
+        <p>
+          Locally stored favorites and preferences remain on your device until you delete them in the app or uninstall
+          MingaGo. We do not store personal data on our own servers.
+        </p>
+        <p>
+          Under the GDPR, you have the right of access, rectification, erasure, restriction of processing, data portability,
+          and objection, as well as the right to lodge a complaint with a supervisory data protection authority.
+        </p>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER / ADRESSE GANZ UNTEN ==================== -->
+    <footer>
+      <div data-lang="de">
+        <h2>Impressum &amp; Kontakt (§ 5 DDG / Verantwortlicher)</h2>
+        <div class="address-box">
+          <strong>Tanja Reize</strong><br />
+          Wilhelm-Busch Str. 41<br />
+          81477 München<br />
+          Deutschland
+        </div>
+        <p>
+          E-Mail: <a href="mailto:tanjareize@web.de">tanjareize@web.de</a>
+        </p>
+        <p class="meta">
+          Hinweis: MingaGo ist ein unabhängiges App-Projekt und steht in keiner offiziellen Verbindung zu MVV, MVG oder der Deutschen Bahn.
+        </p>
+      </div>
+
+      <div data-lang="en" hidden>
+        <h2>Legal Notice &amp; Contact (Controller / § 5 DDG)</h2>
+        <div class="address-box">
+          <strong>Tanja Reize</strong><br />
+          Wilhelm-Busch Str. 41<br />
+          81477 Munich<br />
+          Germany
+        </div>
+        <p>
+          Email: <a href="mailto:tanjareize@web.de">tanjareize@web.de</a>
+        </p>
+        <p class="meta">
+          Note: MingaGo is an independent app project and is not officially affiliated with MVV, MVG, or Deutsche Bahn.
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const normalized = lang === "en" ? "en" : "de";
+      document.documentElement.lang = normalized;
+      document.title =
+        normalized === "en"
+          ? "MingaGo – Privacy Policy & Legal Notice"
+          : "MingaGo – Datenschutzerklärung & Impressum";
+
+      document.querySelectorAll("[data-lang]").forEach(function (el) {
+        el.hidden = el.getAttribute("data-lang") !== normalized;
+      });
+
+      document.getElementById("btn-de").classList.toggle("active", normalized === "de");
+      document.getElementById("btn-en").classList.toggle("active", normalized === "en");
+
+      try {
+        localStorage.setItem("mingago_privacy_lang", normalized);
+      } catch (e) {}
+    }
+
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var urlLang = params.get("lang");
+      var savedLang = null;
+      try {
+        savedLang = localStorage.getItem("mingago_privacy_lang");
+      } catch (e) {}
+
+      if (urlLang === "en" || urlLang === "de") {
+        setLang(urlLang);
+      } else if (savedLang === "en" || savedLang === "de") {
+        setLang(savedLang);
+      } else {
+        var browserLang = (navigator.language || "de").toLowerCase();
+        setLang(browserLang.startsWith("de") ? "de" : "en");
+      }
+    })();
+  </script>
+</body>
+</html>
