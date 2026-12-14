@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Triplana – Datenschutz, Nutzungsbedingungen &amp; Impressum / Privacy Policy</title>
+  <meta name="description" content="Datenschutzerklärung (DSGVO), Privacy Policy (GDPR), Nutzungsbedingungen und Impressum für die Reiseplanungs-App Triplana." />
+  <style>
+    :root {
+      --bg: #fdfaf7;
+      --surface: #ffffff;
+      --surface-alt: #f5efe9;
+      --text: #1f242c;
+      --muted: #5b6370;
+      --border: #e5dcd4;
+      --accent: #e86b52;
+      --accent-dark: #c9523b;
+      --amber: #d99326;
+      --teal: #1d7074;
+      --shadow: 0 10px 30px rgba(31, 36, 44, 0.06);
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #13161b;
+        --surface: #1b2027;
+        --surface-alt: #242a33;
+        --text: #eef1f5;
+        --muted: #a6b0bd;
+        --border: #2f3743;
+        --accent: #f0826b;
+        --accent-dark: #ff9c87;
+        --amber: #efb351;
+        --teal: #57b5b9;
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top right, rgba(232, 107, 82, 0.08), transparent 42%),
+                  radial-gradient(circle at bottom left, rgba(29, 112, 116, 0.08), transparent 45%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(12px);
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #f36258, #f7a63c);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.05rem;
+      box-shadow: 0 4px 12px rgba(243, 98, 88, 0.28);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--surface-alt);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 28px 20px 36px;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      line-height: 1.25;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--teal);
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 26px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.22rem;
+      color: var(--accent-dark);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h3 {
+      margin: 16px 0 6px;
+      font-size: 1.02rem;
+    }
+
+    p {
+      margin: 0 0 10px;
+    }
+
+    ul {
+      margin: 6px 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 10px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 620px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 11px 13px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-alt);
+      font-weight: 700;
+      font-size: 0.86rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .callout {
+      background: var(--surface-alt);
+      border-left: 4px solid var(--teal);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin: 12px 0;
+      font-size: 0.95rem;
+    }
+
+    a {
+      color: var(--accent-dark);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .lang-divider {
+      margin: 34px 0 28px;
+      border: none;
+      border-top: 2px dashed var(--border);
+    }
+
+    footer {
+      max-width: 960px;
+      margin: 8px auto 40px;
+      padding: 0 20px;
+    }
+
+    .address-footer {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .address-footer h2 {
+      margin-bottom: 10px;
+    }
+
+    address {
+      font-style: normal;
+      line-height: 1.75;
+      font-size: 1rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero, section.card, .address-footer {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">&#9992;</span>
+        <span>Triplana</span>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switch / Sprachauswahl">
+        <button type="button" class="lang-btn" data-lang-btn="de" aria-pressed="false">Deutsch</button>
+        <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">English</button>
+        <button type="button" class="lang-btn" data-lang-btn="both" aria-pressed="true">DE &amp; EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================== GERMAN VERSION ======================== -->
+    <article id="sec-de" lang="de">
+      <div class="hero">
+        <span class="badge">DSGVO &amp; TDDDG konform · Local-First Architektur</span>
+        <h1>Datenschutzerklärung, Nutzungsbedingungen &amp; Rechtliche Hinweise</h1>
+        <p>
+          Diese Informationen erklären transparent und verständlich, welche Daten die mobile App
+          <strong>Triplana</strong> verarbeitet, welche Wahlmöglichkeiten du im integrierten Datenschutz-Cockpit hast
+          und wie deine Rechte nach der Datenschutz-Grundverordnung (DSGVO) geschützt werden.
+        </p>
+        <div class="meta-row">
+          <span>Stand: Dezember 2026</span>
+          <span>Anwendungsbereich: Android-App Triplana</span>
+          <span>Verantwortliche &amp; Adresse: siehe Seitenende</span>
+        </div>
+      </div>
+
+      <section class="card">
+        <h2>1. Grundprinzip: Local-First &amp; Datensparsamkeit</h2>
+        <p>
+          Triplana folgt dem Grundsatz <strong>Privacy by Design</strong> und <strong>Privacy by Default</strong>:
+        </p>
+        <ul>
+          <li><strong>Kein Nutzerkonto &amp; kein Entwickler-Server:</strong> Für die Nutzung ist weder eine Registrierung noch eine E-Mail-Adresse oder Telefonnummer erforderlich. Wir betreiben keinen eigenen Server, auf dem deine Reisepläne gespeichert werden.</li>
+          <li><strong>Reine lokale Datenspeicherung:</strong> Sämtliche Reisen, Reisetage, Orte, Notizen, Meilensteine, Aufgaben, eigenen Kategorien, Packlisten und ausgewählte Cover-Bilder verbleiben ausschließlich lokal in der geschützten App-Datenbank deines Geräts.</li>
+          <li><strong>Kein automatisches Cloud-Backup:</strong> Die automatische Android-Cloud-Sicherung der App-Datenbank ist ausdrücklich deaktiviert, damit private Reisedaten nicht unbeabsichtigt auf fremde Sicherungsserver gelangen.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>2. Berechtigungen der App</h2>
+        <p>Triplana fordert ausschließlich technisch erforderliche Berechtigungen an:</p>
+        <ul>
+          <li><strong>Kein Gerätestandort (GPS):</strong> Die App fragt weder im Vorder- noch im Hintergrund deinen GPS- oder Netzwerkstandort ab.</li>
+          <li><strong>Kein allgemeiner Dateisystem-, Kamera- oder Kontaktzugriff:</strong> Eigene Reise-Cover-Bilder lädst du ausschließlich gezielt über die systemeigene Android-Bildauswahl (Photo Picker).</li>
+          <li><strong>Netzwerkzugriff &amp; Netzwerkstatus:</strong> Wird ausschließlich genutzt für aktivierte Karten-/Suchfunktionen, Update-Prüfungen und – vorbehaltlich deiner Einwilligung – für Werbeanzeigen.</li>
+          <li><strong>Android-Werbe-ID:</strong> Wird von Google AdMob nur dann zur Auslieferung passender Anzeigen verwendet, sofern du über den Einwilligungsdialog (Google UMP) eingewilligt hast.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Werbung &amp; Einwilligungsverwaltung (Google AdMob &amp; Google UMP)</h2>
+        <p>
+          Um Triplana kostenlos zur Verfügung stellen zu können, bindet die App am unteren Bildschirmrand ein Werbebanner
+          sowie bei ausgewählten Übergängen gelegentliche Zwischenanzeigen (Interstitials) über <strong>Google AdMob</strong>
+          ein (Anbieter für den EWR und die Schweiz: <em>Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland</em>).
+        </p>
+        <div class="callout">
+          <strong>Strikte Einwilligungssperre:</strong> Triplana prüft vor dem Start von Werbediensten über die integrierte
+          <strong>Google User Messaging Platform (UMP)</strong> deinen Einwilligungsstatus gemäß Art. 6 Abs. 1 lit. a DSGVO
+          und § 25 TDDDG. In Produktiv-Versionen werden ohne gültige Einwilligung bzw. Zulässigkeitsfreigabe von UMP
+          <strong>keine Werbeanfragen</strong> initialisiert oder geladen.
+        </div>
+        <p>Je nach deiner Auswahl im Einwilligungsbanner können durch Google AdMob folgende Daten verarbeitet werden:</p>
+        <ul>
+          <li>Android-Werbe-ID (AD-ID) oder gerätebezogene Anzeigen-Kennungen (sofern freigegeben),</li>
+          <li>IP-Adresse (u. a. zur groben Standortbestimmung auf Länder-/Stadtebene und Betrugsabwehr),</li>
+          <li>Gerätemodell, Betriebssystemversion, Spracheinstellungen und technische App-Interaktionen (z. B. Anzeigenimpressionen, Klicks und Absturzdiagnosen).</li>
+        </ul>
+        <p>
+          <strong>Widerruf &amp; Anpassung jederzeit:</strong> Du kannst deine Einwilligung jederzeit mit Wirkung für die Zukunft in den App-Einstellungen unter
+          <em>Datenschutz-Cockpit → Werbe-Einwilligung verwalten</em> widerrufen oder anpassen. Zudem kannst du die Werbe-ID in den Android-Systemeinstellungen unter
+          <em>Datenschutz → Werbung</em> jederzeit zurücksetzen oder deaktivieren.
+        </p>
+        <p>
+          Eine Datenübermittlung an die Google LLC (USA) richtet sich nach dem EU-U.S. Data Privacy Framework bzw. den Standardvertragsklauseln der EU-Kommission.
+          Weitere Informationen findest du unter
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+          sowie zur Anzeigentechnologie von Google unter
+          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/ads</a>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Optionale Online-Funktionen &amp; Datenempfänger im Überblick</h2>
+        <p>
+          Im <strong>Datenschutz-Cockpit</strong> der App kannst du Online-Verbindungen jederzeit zentral an- oder abschalten.
+          Schaltest du <em>„Online-Karten, Suche &amp; Reise-Helfer“</em> aus, arbeitet Triplana mit der integrierten Offline-Vektorkarte
+          und der rein lokalen Offline-KI – ohne funktionale Netzwerkabfragen.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Funktion</th>
+                <th>Drittanbieter / Empfänger</th>
+                <th>Übermittelte Daten</th>
+                <th>Rechtsgrundlage &amp; Steuerung</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Kartenkacheln</strong><br />(Standard, Englisch, Topo, Fahrrad, ÖPNV, Satellit)</td>
+                <td>OpenStreetMap Foundation, Esri, OpenTopoMap, CyclOSM, ÖPNVKarte (memomaps)</td>
+                <td>IP-Adresse, HTTP-Header (<code>User-Agent</code>) sowie angeforderte Kartenkachel-Koordinaten</td>
+                <td>Art. 6 Abs. 1 lit. b / f DSGVO; jederzeit abschaltbar auf Offline-Vektorkarte</td>
+              </tr>
+              <tr>
+                <td><strong>Ortssuche (Autocomplete) &amp; Karten-Antippen</strong></td>
+                <td>Photon by Komoot</td>
+                <td>Eingegebener Suchbegriff bzw. angetippte Kartenkoordinaten, gewählte App-Sprache (DE/EN), IP-Adresse</td>
+                <td>Art. 6 Abs. 1 lit. b / f DSGVO; abschaltbar über Online-Karten &amp; Suche</td>
+              </tr>
+              <tr>
+                <td><strong>Fuß-, Rad- &amp; Straßen-Routing</strong></td>
+                <td>FOSSGIS / OpenStreetMap OSRM-Routing</td>
+                <td>Geografische Koordinaten deiner geplanten Stopps und gewähltes Transportmittel (Fuß/Rad/Auto), IP-Adresse</td>
+                <td>Art. 6 Abs. 1 lit. b / f DSGVO; abschaltbar (Fallback auf lokale Luftlinien)</td>
+              </tr>
+              <tr>
+                <td><strong>Sehenswürdigkeiten in der Nähe</strong></td>
+                <td>Wikipedia Geosearch (Wikimedia Foundation)</td>
+                <td>Koordinaten des gewählten Reise-Ortes und App-Sprache (DE/EN), IP-Adresse</td>
+                <td>Art. 6 Abs. 1 lit. a / b DSGVO; nur bei aktivem Tipp auf Highlights &amp; aktivierten Online-Helfern</td>
+              </tr>
+              <tr>
+                <td><strong>Ortsübersetzung (DE / EN)</strong></td>
+                <td>MyMemory Translation API</td>
+                <td>Ortsname, Adresse oder Ortsbeschreibung zur Übersetzung, IP-Adresse</td>
+                <td>Art. 6 Abs. 1 lit. b / f DSGVO; abschaltbar über Online-Karten &amp; Suche</td>
+              </tr>
+              <tr>
+                <td><strong>Kostenlose Reise-KI</strong><br />(Reisefragen &amp; Übersetzungs-Fallback)</td>
+                <td>Pollinations Text-API</td>
+                <td>Deine eingegebene Reisefrage sowie ggf. kompakte Titel/Orte der gewählten Reise, IP-Adresse</td>
+                <td>Art. 6 Abs. 1 lit. a / b DSGVO; nur bei aktiver Frage &amp; aktivierten Online-Helfern (sonst lokale Offline-KI)</td>
+              </tr>
+              <tr>
+                <td><strong>Optionale Cloud-KI (eigener API-Key / BYOK)</strong></td>
+                <td>Google Gemini oder von dir selbst konfigurierter OpenAI-kompatibler Endpunkt</td>
+                <td>Deine Frage, Reiseziel und kurze Planübersicht – nur mit deinem eigenen API-Schlüssel</td>
+                <td>Art. 6 Abs. 1 lit. a DSGVO (striktes Opt-In; standardmäßig <strong>ausgeschaltet</strong>)</td>
+              </tr>
+              <tr>
+                <td><strong>Geteilte Maps-Kurzlinks auflösen</strong></td>
+                <td>Ziel-Webserver des geteilten Kurzlinks</td>
+                <td>Abruf der HTTP-Weiterleitungsadresse des von dir geteilten Links</td>
+                <td>Art. 6 Abs. 1 lit. a / b DSGVO; eigener Schalter im Datenschutz-Cockpit</td>
+              </tr>
+              <tr>
+                <td><strong>Routen-Export zu Google Maps &amp; Play Store Bewertung / Updates</strong></td>
+                <td>Google Ireland Limited (Google Maps App / Google Play)</td>
+                <td>Bei „In Maps öffnen“: Stopp-Koordinaten an Google Maps; In-App-Review &amp; Update-Check über Google Play Services</td>
+                <td>Aktive Nutzeraktion (Art. 6 Abs. 1 lit. b DSGVO); ab Übergabe gelten Googles Datenschutzbestimmungen</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>5. Speicherdauer &amp; Datensicherheit</h2>
+        <ul>
+          <li><strong>Lokale Speicherdauer:</strong> Deine Reisepläne und Einstellungen bleiben nur so lange auf deinem Smartphone gespeichert, bis du sie in der App löschst oder Triplana deinstallierst.</li>
+          <li><strong>Verschlüsselte Übertragung:</strong> Sämtliche optionalen Netzwerkverbindungen (Karten, Suche, Übersetzung, KI, Anzeigen) erfolgen verschlüsselt über HTTPS/TLS.</li>
+          <li><strong>Eigene Backups:</strong> Du kannst jederzeit unter <em>Einstellungen → Alle Daten exportieren (JSON)</em> eine Sicherungskopie anfertigen und an einem Ort deiner Wahl verwahren.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Deine Betroffenenrechte nach DSGVO</h2>
+        <p>Dir stehen nach Maßgabe der DSGVO folgende Rechte zu:</p>
+        <ul>
+          <li><strong>Recht auf Auskunft &amp; Datenübertragbarkeit (Art. 15, 20 DSGVO):</strong> Exportiere jederzeit alle gespeicherten Reisen, Stopps, Aufgaben und Listen vollständig als strukturierte JSON-Datei direkt in der App.</li>
+          <li><strong>Recht auf Berichtigung (Art. 16 DSGVO):</strong> Alle Angaben in deinen Reisen lassen sich jederzeit direkt bearbeiten.</li>
+          <li><strong>Recht auf Löschung (Art. 17 DSGVO):</strong> Unter <em>Einstellungen → Alle App-Daten unwiderruflich löschen</em> werden sämtliche lokalen Datenbanken, Einstellungen und gespeicherten Cover-Bilder restlos gelöscht.</li>
+          <li><strong>Recht auf Einschränkung &amp; Widerspruch (Art. 18, 21 DSGVO):</strong> Online-Funktionen können einzeln abgeschaltet werden; gegen Anzeigen-Verarbeitungen greift der jederzeitige Widerruf im UMP-Formular.</li>
+          <li><strong>Widerruf erteilter Einwilligungen (Art. 7 Abs. 3 DSGVO):</strong> Einwilligungen zu Werbung oder optionaler Cloud-KI sind jederzeit ohne Nachteile für die Kernfunktionen widerrufbar.</li>
+          <li><strong>Beschwerderecht bei einer Aufsichtsbehörde (Art. 77 DSGVO):</strong> Du hast das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde, z. B. beim <em>Bayerischen Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach, Deutschland</em>.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>7. Jugendschutz &amp; Kinder</h2>
+        <p>
+          Triplana richtet sich an allgemeine Reisende und ist nicht speziell auf Kinder unter 13 bzw. 16 Jahren ausgerichtet.
+          Wir erheben wissentlich keine personenbezogenen Daten von Kindern.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>8. Nutzungsbedingungen, Haftungsausschluss &amp; Quellen</h2>
+        <ul>
+          <li><strong>Nutzungszweck:</strong> Triplana dient der persönlichen Reise- und Routenplanung.</li>
+          <li><strong>Unverbindliche Orientierungswerte:</strong> Berechnete Wegzeiten, Routenverläufe, Sonnenuntergangs- und Golden-Hour-Zeiten sowie automatische oder KI-gestützte Ortsvorschläge sind unverbindliche Orientierungshilfen. Bitte überprüfe Öffnungszeiten, Ticket-Vorgaben, Verkehrsverhältnisse und Wegebedingungen stets eigenverantwortlich vor Ort.</li>
+          <li><strong>Datensicherung:</strong> Da alle Inhalte ausschließlich lokal auf deinem Gerät liegen, empfehlen wir vor Gerätewechseln oder Neuinstallationen einen regelmäßigen JSON-Backup-Export.</li>
+          <li><strong>Quellen &amp; Open-Source-Hinweise:</strong> Kartendaten © OpenStreetMap-Mitwirkende (ODbL); Ortssuche Photon by Komoot; Kacheln © Esri, © OpenTopoMap (CC-BY-SA), CyclOSM, ÖPNVKarte (memomaps); Routing FOSSGIS OSRM; Ortswissen Wikipedia (CC BY-SA 4.0); Android Jetpack, osmdroid, OkHttp, kotlinx.serialization (Apache-2.0). Google Maps™ ist eine Marke von Google LLC.</li>
+        </ul>
+      </section>
+    </article>
+
+    <hr class="lang-divider" />
+
+    <!-- ======================== ENGLISH VERSION ======================== -->
+    <article id="sec-en" lang="en">
+      <div class="hero">
+        <span class="badge">GDPR &amp; ePrivacy Compliant · Local-First Architecture</span>
+        <h1>Privacy Policy, Terms of Use &amp; Legal Information</h1>
+        <p>
+          This notice explains transparently what data the <strong>Triplana</strong> Android travel planner processes,
+          how you can control every online feature inside the in-app Privacy Cockpit, and your rights under the
+          European General Data Protection Regulation (GDPR).
+        </p>
+        <div class="meta-row">
+          <span>Last Updated: December 2026</span>
+          <span>Scope: Triplana Android App</span>
+          <span>Controller &amp; Address: see bottom of page</span>
+        </div>
+      </div>
+
+      <section class="card">
+        <h2>1. Core Principle: Local-First &amp; Data Minimization</h2>
+        <p>
+          Triplana is built around <strong>Privacy by Design</strong> and <strong>Privacy by Default</strong>:
+        </p>
+        <ul>
+          <li><strong>No Account &amp; No Developer Backend:</strong> No registration, email address, or phone number is required. We do not operate a backend server that stores or profiles your trips.</li>
+          <li><strong>Strict On-Device Storage:</strong> All trips, days, stops, notes, milestones, tasks, custom categories, packing lists, and selected cover photos remain exclusively in the app's private database on your device.</li>
+          <li><strong>Cloud Auto-Backup Disabled:</strong> Automatic Android cloud backup is turned off for the app database so personal travel records are not uploaded automatically to third-party backup servers.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>2. App Permissions</h2>
+        <p>Triplana requests only minimal technical permissions:</p>
+        <ul>
+          <li><strong>Zero Device Location (GPS):</strong> The app never accesses your device's GPS or background location.</li>
+          <li><strong>Zero Broad Storage, Camera, or Contacts Access:</strong> Custom trip covers are loaded strictly via the Android system Photo Picker when you choose an image.</li>
+          <li><strong>Network Access &amp; Network State:</strong> Used solely for enabled map/search features, update checks, and—subject to consent—advertising.</li>
+          <li><strong>Android Advertising ID:</strong> Used by Google AdMob only if permitted by your consent status via Google UMP.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Advertising &amp; Consent Management (Google AdMob &amp; Google UMP)</h2>
+        <p>
+          To offer Triplana free of charge, the app displays a bottom banner ad and occasional transition ads (interstitials)
+          powered by <strong>Google AdMob</strong> (EEA/Switzerland entity: <em>Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland</em>).
+        </p>
+        <div class="callout">
+          <strong>Strict Consent Gate:</strong> Before initializing ads in production, Triplana checks your consent status
+          via Google's integrated <strong>User Messaging Platform (UMP)</strong> under Art. 6(1)(a) GDPR and § 25 German TDDDG.
+          Without valid consent / UMP authorization, <strong>no ad requests</strong> are initialized or loaded in release builds.
+        </div>
+        <p>Depending on your consent choice, Google AdMob may process:</p>
+        <ul>
+          <li>Your Android Advertising ID (AD-ID) or app-scoped advertising identifiers (if consented),</li>
+          <li>IP address (for coarse geolocation and fraud/invalid traffic prevention),</li>
+          <li>Device model, OS version, language settings, ad impressions, clicks, and crash/diagnostic telemetry.</li>
+        </ul>
+        <p>
+          <strong>Manage or Withdraw Consent Anytime:</strong> You can update or withdraw your consent at any time inside Triplana under
+          <em>Settings → Privacy Cockpit → Manage Ad Consent</em>. You can also reset or opt out of your Advertising ID in Android Settings under
+          <em>Privacy → Ads</em>.
+        </p>
+        <p>
+          Data transfers to Google LLC (USA) rely on the EU-U.S. Data Privacy Framework or Standard Contractual Clauses.
+          Learn more in Google's Privacy Policy at
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+          and Advertising documentation at
+          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/ads</a>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Optional Online Features &amp; Third-Party Recipients</h2>
+        <p>
+          Inside the in-app <strong>Privacy Cockpit</strong>, you can toggle online connectivity at any time.
+          When <em>"Online Maps, Search &amp; Travel Helpers"</em> is switched off, Triplana uses its built-in Offline Vector Map
+          and strictly local Offline AI without making functional online calls.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Third-Party Recipient</th>
+                <th>Data Transmitted</th>
+                <th>Legal Basis &amp; Control</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Map Tiles</strong><br />(Standard, English, Topo, Cycling, Transit, Satellite)</td>
+                <td>OpenStreetMap Foundation, Esri, OpenTopoMap, CyclOSM, memomaps</td>
+                <td>IP address, HTTP header (<code>User-Agent</code>), requested map tile coordinates</td>
+                <td>Art. 6(1)(b)/(f) GDPR; switch off anytime for Offline Vector Map</td>
+              </tr>
+              <tr>
+                <td><strong>Place Autocomplete &amp; Map Tap Lookup</strong></td>
+                <td>Photon by Komoot</td>
+                <td>Search query or tapped map coordinates, selected app language (DE/EN), IP address</td>
+                <td>Art. 6(1)(b)/(f) GDPR; controlled via Online Maps &amp; Search toggle</td>
+              </tr>
+              <tr>
+                <td><strong>Walking, Cycling &amp; Driving Routes</strong></td>
+                <td>FOSSGIS / OpenStreetMap OSRM</td>
+                <td>Planned stop coordinates and selected transport profile, IP address</td>
+                <td>Art. 6(1)(b)/(f) GDPR; toggleable (falls back to offline straight lines)</td>
+              </tr>
+              <tr>
+                <td><strong>Nearby Sights &amp; Highlights</strong></td>
+                <td>Wikipedia Geosearch (Wikimedia Foundation)</td>
+                <td>Coordinates of chosen place and app language (DE/EN), IP address</td>
+                <td>Art. 6(1)(a)/(b) GDPR; only upon user tap when online helpers are active</td>
+              </tr>
+              <tr>
+                <td><strong>Place Translation (DE / EN)</strong></td>
+                <td>MyMemory Translation API</td>
+                <td>Place name, address, or short description to translate, IP address</td>
+                <td>Art. 6(1)(b)/(f) GDPR; controlled via Online Maps &amp; Search toggle</td>
+              </tr>
+              <tr>
+                <td><strong>Free Travel AI</strong><br />(Trip questions &amp; translation fallback)</td>
+                <td>Pollinations Text API</td>
+                <td>Your travel question or place text when asking online, IP address</td>
+                <td>Art. 6(1)(a)/(b) GDPR; falls back to Offline AI when disabled</td>
+              </tr>
+              <tr>
+                <td><strong>Optional Cloud AI (BYOK)</strong></td>
+                <td>Google Gemini or your custom OpenAI-compatible provider</td>
+                <td>Your question, destination, and brief trip summary using your own API key</td>
+                <td>Art. 6(1)(a) GDPR (strict Opt-In; disabled by default)</td>
+              </tr>
+              <tr>
+                <td><strong>Short-Link Resolution</strong></td>
+                <td>Target server of shared short map link</td>
+                <td>HTTPS redirect lookup for links you explicitly share into Triplana</td>
+                <td>Art. 6(1)(a)/(b) GDPR; separate toggle in Privacy Cockpit</td>
+              </tr>
+              <tr>
+                <td><strong>Google Maps Handoff &amp; Play Review / Updates</strong></td>
+                <td>Google Ireland Limited (Google Maps / Google Play)</td>
+                <td>On export tap: coordinates handed to Maps app; Play In-App Review &amp; Updates via Google Play</td>
+                <td>User-initiated action (Art. 6(1)(b) GDPR); subject to Google's Privacy Policy</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>5. Retention &amp; Security</h2>
+        <ul>
+          <li><strong>On-Device Retention:</strong> Your travel plans remain solely on your device until you erase them in Settings or uninstall the app.</li>
+          <li><strong>Transport Encryption:</strong> All optional online connections use encrypted HTTPS/TLS transport.</li>
+          <li><strong>Personal Backups:</strong> Export a portable JSON backup anytime under <em>Settings → Export All Data (JSON)</em>.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Your Rights under GDPR</h2>
+        <ul>
+          <li><strong>Access &amp; Portability (Art. 15, 20 GDPR):</strong> Export all trips, stops, tasks, categories, and packing lists anytime as JSON directly inside Triplana.</li>
+          <li><strong>Rectification (Art. 16 GDPR):</strong> Edit or correct any trip entry directly inside the planner.</li>
+          <li><strong>Erasure (Art. 17 GDPR):</strong> Use <em>Settings → Permanently Delete All Data</em> to wipe all local databases, preferences, and saved cover photos irreversibly.</li>
+          <li><strong>Restriction, Objection &amp; Withdrawal (Art. 18, 21, 7(3) GDPR):</strong> Disable online toggles anytime and manage/withdraw ad consent via UMP without affecting core offline planning.</li>
+          <li><strong>Supervisory Authority Complaint (Art. 77 GDPR):</strong> You may lodge a complaint with a competent supervisory authority, such as the <em>Bavarian Data Protection Authority (BayLDA), Promenade 18, 91522 Ansbach, Germany</em>.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>7. Children's Privacy</h2>
+        <p>
+          Triplana is intended for general audiences and is not directed to children under 13 (or 16 in applicable EU jurisdictions).
+          We do not knowingly collect personal data from children.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>8. Terms of Use, Disclaimer &amp; Open-Source Attribution</h2>
+        <ul>
+          <li><strong>Informational Estimates:</strong> Travel durations, routing paths, Golden Hour / solar estimates, and AI recommendations are non-binding planning aids. Always verify local opening hours, transit rules, and safety conditions independently.</li>
+          <li><strong>Local Responsibility:</strong> Because plans reside locally on your device, maintain regular JSON backups before changing devices.</li>
+          <li><strong>Attribution:</strong> Map data © OpenStreetMap contributors (ODbL); search powered by Photon by Komoot; tiles © Esri, © OpenTopoMap (CC-BY-SA), CyclOSM, memomaps.de; routing by FOSSGIS OSRM; knowledge snippets from Wikipedia (CC BY-SA 4.0); Android Jetpack, osmdroid, OkHttp, kotlinx.serialization (Apache 2.0). Google Maps™ is a trademark of Google LLC.</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <!-- ======================== PUBLISHER ADDRESS AT THE VERY BOTTOM ======================== -->
+  <footer>
+    <section class="address-footer" aria-label="Verantwortliche und Impressum / Data Controller and Imprint">
+      <h2>Verantwortliche &amp; Impressum / Data Controller &amp; Legal Notice (§ 5 DDG / Art. 4 GDPR)</h2>
+      <address>
+        <strong>Tanja Reize</strong><br />
+        Wilhelm-Busch Str. 41<br />
+        81477 München<br />
+        Deutschland / Germany<br />
+        E-Mail: <a href="mailto:tanjareize@web.de">tanjareize@web.de</a>
+      </address>
+    </section>
+  </footer>
+
+  <script>
+    (function () {
+      var deSec = document.getElementById("sec-de");
+      var enSec = document.getElementById("sec-en");
+      var divider = document.querySelector(".lang-divider");
+      var buttons = document.querySelectorAll("[data-lang-btn]");
+
+      function applyLang(mode) {
+        if (mode === "de") {
+          deSec.classList.remove("hidden");
+          enSec.classList.add("hidden");
+          if (divider) divider.classList.add("hidden");
+          document.documentElement.lang = "de";
+        } else if (mode === "en") {
+          deSec.classList.add("hidden");
+          enSec.classList.remove("hidden");
+          if (divider) divider.classList.add("hidden");
+          document.documentElement.lang = "en";
+        } else {
+          deSec.classList.remove("hidden");
+          enSec.classList.remove("hidden");
+          if (divider) divider.classList.remove("hidden");
+          document.documentElement.lang = "de";
+        }
+        buttons.forEach(function (btn) {
+          btn.setAttribute("aria-pressed", btn.getAttribute("data-lang-btn") === mode ? "true" : "false");
+        });
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          applyLang(btn.getAttribute("data-lang-btn"));
+        });
+      });
+
+      var params = new URLSearchParams(window.location.search);
+      var qLang = (params.get("lang") || "").toLowerCase();
+      if (qLang === "de" || qLang === "en" || qLang === "both") {
+        applyLang(qLang);
+      } else {
+        var navLang = (navigator.language || "de").toLowerCase();
+        applyLang(navLang.indexOf("de") === 0 ? "de" : "en");
+      }
+    })();
+  </script>
+</body>
+</html>
